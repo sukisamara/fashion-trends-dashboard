@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:06:59.752502+00:00",
+  "generated_at": "2026-12-22T14:09:36.244393+00:00",
   "geo": "worldwide",
   "timeframe": "today 12-m",
   "benchmark": "Nike",
@@ -34,7 +34,7 @@
         },
         {
           "date": "2026-02-01",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-02-08",
@@ -54,7 +54,7 @@
         },
         {
           "date": "2026-03-08",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-03-15",
@@ -62,7 +62,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 19
+          "value": 20
         },
         {
           "date": "2026-03-29",
@@ -78,15 +78,15 @@
         },
         {
           "date": "2026-04-19",
-          "value": 31
-        },
-        {
-          "date": "2026-04-26",
           "value": 32
         },
         {
+          "date": "2026-04-26",
+          "value": 31
+        },
+        {
           "date": "2026-05-03",
-          "value": 41
+          "value": 40
         },
         {
           "date": "2026-05-10",
@@ -94,11 +94,11 @@
         },
         {
           "date": "2026-05-17",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-05-24",
-          "value": 17
+          "value": 16
         },
         {
           "date": "2026-05-31",
@@ -106,7 +106,7 @@
         },
         {
           "date": "2026-06-07",
-          "value": 11
+          "value": 10
         },
         {
           "date": "2026-06-14",
@@ -118,7 +118,7 @@
         },
         {
           "date": "2026-06-28",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-07-05",
@@ -126,7 +126,7 @@
         },
         {
           "date": "2026-07-12",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-07-19",
@@ -158,7 +158,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-09-13",
@@ -182,7 +182,7 @@
         },
         {
           "date": "2026-10-18",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-10-25",
@@ -198,7 +198,7 @@
         },
         {
           "date": "2026-11-15",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-11-22",
@@ -224,7 +224,7 @@
       "summary": {
         "latest": 10,
         "avg": 12.2,
-        "change_pct": 20.0
+        "change_pct": 24.1
       },
       "rising_queries": [
         {
@@ -233,14 +233,14 @@
         },
         {
           "query": "louis vuitton discovery backpack",
-          "value": 1800
-        },
-        {
-          "query": "louis vuitton backpack",
-          "value": 700
+          "value": 1900
         },
         {
           "query": "louis vuitton watch",
+          "value": 650
+        },
+        {
+          "query": "louis vuitton backpack",
           "value": 600
         },
         {
@@ -259,7 +259,7 @@
         },
         {
           "date": "2025-12-28",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-01-04",
@@ -307,11 +307,11 @@
         },
         {
           "date": "2026-03-22",
-          "value": 22
+          "value": 21
         },
         {
           "date": "2026-03-29",
-          "value": 31
+          "value": 32
         },
         {
           "date": "2026-04-05",
@@ -323,11 +323,11 @@
         },
         {
           "date": "2026-04-19",
-          "value": 33
+          "value": 32
         },
         {
           "date": "2026-04-26",
-          "value": 31
+          "value": 32
         },
         {
           "date": "2026-05-03",
@@ -335,7 +335,7 @@
         },
         {
           "date": "2026-05-10",
-          "value": 35
+          "value": 34
         },
         {
           "date": "2026-05-17",
@@ -351,7 +351,7 @@
         },
         {
           "date": "2026-06-07",
-          "value": 11
+          "value": 12
         },
         {
           "date": "2026-06-14",
@@ -375,7 +375,7 @@
         },
         {
           "date": "2026-07-19",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-07-26",
@@ -415,7 +415,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-10-04",
@@ -455,7 +455,7 @@
         },
         {
           "date": "2026-12-06",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-12-13",
@@ -468,21 +468,21 @@
       ],
       "summary": {
         "latest": 11,
-        "avg": 13.6,
-        "change_pct": 17.6
+        "avg": 13.7,
+        "change_pct": 20.6
       },
       "rising_queries": [
         {
           "query": "gucci morty",
-          "value": 13900
+          "value": 14800
         },
         {
           "query": "gucci backpack",
-          "value": 850
+          "value": 900
         },
         {
           "query": "gucci dress",
-          "value": 700
+          "value": 750
         },
         {
           "query": "gucci pet",
@@ -490,7 +490,7 @@
         },
         {
           "query": "gucci earrings",
-          "value": 350
+          "value": 400
         }
       ]
     },
@@ -512,7 +512,7 @@
         },
         {
           "date": "2026-01-11",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-01-18",
@@ -524,7 +524,7 @@
         },
         {
           "date": "2026-02-01",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-02-08",
@@ -532,7 +532,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-02-22",
@@ -540,11 +540,11 @@
         },
         {
           "date": "2026-03-01",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-03-08",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-03-15",
@@ -560,7 +560,7 @@
         },
         {
           "date": "2026-04-05",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2026-04-12",
@@ -576,11 +576,11 @@
         },
         {
           "date": "2026-05-03",
-          "value": 16
+          "value": 17
         },
         {
           "date": "2026-05-10",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-05-17",
@@ -604,7 +604,7 @@
         },
         {
           "date": "2026-06-21",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-06-28",
@@ -652,7 +652,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 14
+          "value": 15
         },
         {
           "date": "2026-09-20",
@@ -672,11 +672,11 @@
         },
         {
           "date": "2026-10-18",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-10-25",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-11-01",
@@ -692,15 +692,15 @@
         },
         {
           "date": "2026-11-22",
-          "value": 15
+          "value": 14
         },
         {
           "date": "2026-11-29",
-          "value": 14
+          "value": 15
         },
         {
           "date": "2026-12-06",
-          "value": 14
+          "value": 15
         },
         {
           "date": "2026-12-13",
@@ -713,21 +713,21 @@
       ],
       "summary": {
         "latest": 17,
-        "avg": 13.8,
-        "change_pct": 17.0
+        "avg": 13.9,
+        "change_pct": 23.1
       },
       "rising_queries": [
         {
           "query": "chanel rouge allure velvet luminous matte lip colour",
-          "value": 1750
+          "value": 1800
         },
         {
           "query": "chanel maxi flap bag",
-          "value": 1050
+          "value": 950
         },
         {
           "query": "chanel les beiges healthy glow foundation",
-          "value": 300
+          "value": 350
         },
         {
           "query": "chanel 25 mini",
@@ -785,7 +785,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-03-08",
@@ -958,21 +958,21 @@
       ],
       "summary": {
         "latest": 0,
-        "avg": 0.8,
+        "avg": 0.7,
         "change_pct": 0
       },
       "rising_queries": [
         {
           "query": "batuflex hermès 2.0",
-          "value": 8600
+          "value": 8400
         },
         {
           "query": "amazon hermès birkin lookalike",
-          "value": 4700
+          "value": 4750
         },
         {
           "query": "hermès sandals",
-          "value": 160
+          "value": 170
         },
         {
           "query": "bracelet hermès",
@@ -994,7 +994,7 @@
         },
         {
           "date": "2026-01-04",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-01-11",
@@ -1014,11 +1014,11 @@
         },
         {
           "date": "2026-02-08",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-02-15",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-02-22",
@@ -1026,7 +1026,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-03-08",
@@ -1038,7 +1038,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-03-29",
@@ -1050,7 +1050,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-04-19",
@@ -1066,7 +1066,7 @@
         },
         {
           "date": "2026-05-10",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-05-17",
@@ -1082,11 +1082,11 @@
         },
         {
           "date": "2026-06-07",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-06-14",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-06-21",
@@ -1130,11 +1130,11 @@
         },
         {
           "date": "2026-08-30",
-          "value": 15
+          "value": 14
         },
         {
           "date": "2026-09-06",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-09-13",
@@ -1150,7 +1150,7 @@
         },
         {
           "date": "2026-10-04",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-10-11",
@@ -1158,11 +1158,11 @@
         },
         {
           "date": "2026-10-18",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-10-25",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-11-01",
@@ -1170,7 +1170,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-11-15",
@@ -1200,12 +1200,12 @@
       "summary": {
         "latest": 18,
         "avg": 14.0,
-        "change_pct": 21.1
+        "change_pct": 19.0
       },
       "rising_queries": [
         {
           "query": "dior medallion lip balm",
-          "value": 9900
+          "value": 9750
         },
         {
           "query": "dior sauvage extrait",
@@ -1213,7 +1213,7 @@
         },
         {
           "query": "dior diorshow iconic overcurl mascara",
-          "value": 900
+          "value": 850
         },
         {
           "query": "dior backstage face and body foundation",
@@ -1221,7 +1221,7 @@
         },
         {
           "query": "dior addict shine lipstick",
-          "value": 500
+          "value": 450
         }
       ]
     },
@@ -1243,7 +1243,7 @@
         },
         {
           "date": "2026-01-11",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-01-18",
@@ -1255,7 +1255,7 @@
         },
         {
           "date": "2026-02-01",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-02-08",
@@ -1263,15 +1263,15 @@
         },
         {
           "date": "2026-02-15",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-02-22",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-03-01",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-03-08",
@@ -1283,7 +1283,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-03-29",
@@ -1291,11 +1291,11 @@
         },
         {
           "date": "2026-04-05",
-          "value": 30
+          "value": 31
         },
         {
           "date": "2026-04-12",
-          "value": 33
+          "value": 34
         },
         {
           "date": "2026-04-19",
@@ -1303,7 +1303,7 @@
         },
         {
           "date": "2026-04-26",
-          "value": 66
+          "value": 68
         },
         {
           "date": "2026-05-03",
@@ -1315,7 +1315,7 @@
         },
         {
           "date": "2026-05-17",
-          "value": 25
+          "value": 24
         },
         {
           "date": "2026-05-24",
@@ -1323,11 +1323,11 @@
         },
         {
           "date": "2026-05-31",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-06-07",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-06-14",
@@ -1335,7 +1335,7 @@
         },
         {
           "date": "2026-06-21",
-          "value": 11
+          "value": 10
         },
         {
           "date": "2026-06-28",
@@ -1355,7 +1355,7 @@
         },
         {
           "date": "2026-07-26",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-08-02",
@@ -1367,7 +1367,7 @@
         },
         {
           "date": "2026-08-16",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-08-23",
@@ -1379,7 +1379,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-09-13",
@@ -1407,7 +1407,7 @@
         },
         {
           "date": "2026-10-25",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-11-01",
@@ -1435,7 +1435,7 @@
         },
         {
           "date": "2026-12-13",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-12-20",
@@ -1445,28 +1445,28 @@
       "summary": {
         "latest": 10,
         "avg": 14.7,
-        "change_pct": 12.1
+        "change_pct": 9.1
       },
       "rising_queries": [
         {
           "query": "the devil wears prada 2 showtimes",
-          "value": 17900
+          "value": 16650
         },
         {
           "query": "prada paradoxe sweet chemistry",
-          "value": 7200
+          "value": 7300
         },
         {
           "query": "how long is devil wears prada 2",
-          "value": 3300
+          "value": 3600
         },
         {
           "query": "devil wears prada 2 streaming",
-          "value": 2900
+          "value": 2850
         },
         {
           "query": "prada paradigme le parfum",
-          "value": 1400
+          "value": 1450
         }
       ]
     },
@@ -1496,7 +1496,7 @@
         },
         {
           "date": "2026-01-25",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-02-01",
@@ -1556,7 +1556,7 @@
         },
         {
           "date": "2026-05-10",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-05-17",
@@ -1608,7 +1608,7 @@
         },
         {
           "date": "2026-08-09",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-08-16",
@@ -1620,7 +1620,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-09-06",
@@ -1689,29 +1689,29 @@
       ],
       "summary": {
         "latest": 6,
-        "avg": 4.4,
+        "avg": 4.5,
         "change_pct": 22.2
       },
       "rising_queries": [
         {
           "query": "burberry goddess amber vanilla",
-          "value": 7450
-        },
-        {
-          "query": "alaskaair",
-          "value": 7250
-        },
-        {
-          "query": "jiffy lube",
-          "value": 5600
+          "value": 7950
         },
         {
           "query": "burberry hırka",
-          "value": 1200
+          "value": 1250
         },
         {
           "query": "burberry backpack",
           "value": 250
+        },
+        {
+          "query": "burberry crossbody bag",
+          "value": 180
+        },
+        {
+          "query": "burberry goddess eau de parfum",
+          "value": 140
         }
       ]
     },
@@ -1749,7 +1749,7 @@
         },
         {
           "date": "2026-02-08",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-02-15",
@@ -1773,7 +1773,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-03-29",
@@ -1865,7 +1865,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-09-06",
@@ -1934,21 +1934,21 @@
       ],
       "summary": {
         "latest": 5,
-        "avg": 4.3,
+        "avg": 4.4,
         "change_pct": 26.7
       },
       "rising_queries": [
         {
           "query": "palazzo versace dubai",
-          "value": 1400
-        },
-        {
-          "query": "versace bag",
-          "value": 60
+          "value": 1350
         },
         {
           "query": "versace watch",
           "value": 60
+        },
+        {
+          "query": "versace bag",
+          "value": 50
         },
         {
           "query": "versace shoes",
@@ -1956,7 +1956,7 @@
         },
         {
           "query": "versace logo",
-          "value": 50
+          "value": 40
         }
       ]
     },
@@ -2106,7 +2106,7 @@
         },
         {
           "date": "2026-08-23",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-08-30",
@@ -2185,15 +2185,11 @@
       "rising_queries": [
         {
           "query": "yves saint laurent libre berry crush eau de parfum",
-          "value": 9850
+          "value": 7800
         },
         {
           "query": "yves saint laurent berry crush",
-          "value": 5550
-        },
-        {
-          "query": "yves saint laurent libre berry crush",
-          "value": 5250
+          "value": 5400
         },
         {
           "query": "yves saint laurent lash clash extreme volume mascara",
@@ -2202,6 +2198,10 @@
         {
           "query": "yves saint laurent libre eau de parfum gift set",
           "value": 850
+        },
+        {
+          "query": "yves saint laurent black opium eau de parfum over red",
+          "value": 350
         }
       ]
     },
@@ -2243,7 +2243,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-02-22",
@@ -2255,7 +2255,7 @@
         },
         {
           "date": "2026-03-08",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-03-15",
@@ -2367,7 +2367,7 @@
         },
         {
           "date": "2026-09-20",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-09-27",
@@ -2395,7 +2395,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-11-15",
@@ -2425,28 +2425,28 @@
       "summary": {
         "latest": 3,
         "avg": 3.3,
-        "change_pct": 33.3
+        "change_pct": 50.0
       },
       "rising_queries": [
         {
-          "query": "trash bag large pouch",
-          "value": 47000
+          "query": "balenciaga trash bag large pouch",
+          "value": 44700
         },
         {
-          "query": "trash bag large pouch balenciaga",
-          "value": 45100
+          "query": "trash bag large pouch",
+          "value": 41350
         },
         {
           "query": "balenciaga trash bag yellow",
-          "value": 22750
+          "value": 17350
         },
         {
           "query": "balenciaga yellow plastic bag",
-          "value": 5600
+          "value": 10800
         },
         {
           "query": "trash bag balenciaga",
-          "value": 2600
+          "value": 2550
         }
       ]
     },
@@ -2496,7 +2496,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-03-08",
@@ -2552,7 +2552,7 @@
         },
         {
           "date": "2026-06-07",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-06-14",
@@ -2636,7 +2636,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-11-08",
@@ -2670,12 +2670,12 @@
       "summary": {
         "latest": 2,
         "avg": 1.6,
-        "change_pct": 33.3
+        "change_pct": 14.3
       },
       "rising_queries": [
         {
           "query": "givenchy irresistible nectar",
-          "value": 4300
+          "value": 4150
         },
         {
           "query": "givenchy society sport",
@@ -2683,11 +2683,11 @@
         },
         {
           "query": "givenchy gentleman society sport",
-          "value": 2200
+          "value": 2000
         },
         {
           "query": "givenchy desobeissant",
-          "value": 850
+          "value": 800
         },
         {
           "query": "givenchy sport",
@@ -2805,7 +2805,7 @@
         },
         {
           "date": "2026-06-21",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-06-28",
@@ -2821,11 +2821,11 @@
         },
         {
           "date": "2026-07-19",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-07-26",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-08-02",
@@ -2837,7 +2837,7 @@
         },
         {
           "date": "2026-08-16",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-08-23",
@@ -2845,11 +2845,11 @@
         },
         {
           "date": "2026-08-30",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-09-06",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-09-13",
@@ -2914,13 +2914,13 @@
       ],
       "summary": {
         "latest": 2,
-        "avg": 1.6,
+        "avg": 1.5,
         "change_pct": 25.0
       },
       "rising_queries": [
         {
           "query": "rakhim abramov fendi 2",
-          "value": 650
+          "value": 600
         },
         {
           "query": "rakhim fendi 2",
@@ -2928,15 +2928,15 @@
         },
         {
           "query": "fendi match sneakers",
-          "value": 190
-        },
-        {
-          "query": "fendi flow sneakers",
           "value": 180
         },
         {
-          "query": "mens fendi sneakers",
+          "query": "fendi flow sneakers",
           "value": 170
+        },
+        {
+          "query": "mens fendi sneakers",
+          "value": 160
         }
       ]
     },
@@ -3014,7 +3014,7 @@
         },
         {
           "date": "2026-04-19",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-04-26",
@@ -3172,16 +3172,16 @@
           "value": 300
         },
         {
-          "query": "bottega veneta black",
-          "value": 180
-        },
-        {
           "query": "bottega veneta eau de parfum",
           "value": 170
         },
         {
+          "query": "bottega veneta black",
+          "value": 150
+        },
+        {
           "query": "bottega veneta jacket",
-          "value": 160
+          "value": 140
         }
       ]
     },
@@ -3239,7 +3239,7 @@
         },
         {
           "date": "2026-03-15",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-03-22",
@@ -3339,7 +3339,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-09-13",
@@ -3375,7 +3375,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-11-15",
@@ -3391,7 +3391,7 @@
         },
         {
           "date": "2026-12-06",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-12-13",
@@ -3404,29 +3404,29 @@
       ],
       "summary": {
         "latest": 7,
-        "avg": 5.2,
-        "change_pct": 23.8
+        "avg": 5.3,
+        "change_pct": 22.7
       },
       "rising_queries": [
         {
           "query": "valentino vendetta donna",
-          "value": 9700
+          "value": 10100
         },
         {
           "query": "vendetta valentino",
-          "value": 9550
+          "value": 10000
         },
         {
           "query": "valentino born in roma purple melancholia",
-          "value": 7250
-        },
-        {
-          "query": "valentino melancholia",
-          "value": 6350
+          "value": 6250
         },
         {
           "query": "valentino purple melancholia",
-          "value": 6150
+          "value": 5550
+        },
+        {
+          "query": "valentino melancholia",
+          "value": 5500
         }
       ]
     },
@@ -3512,7 +3512,7 @@
         },
         {
           "date": "2026-05-03",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-05-10",
@@ -3632,7 +3632,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-12-06",
@@ -3644,34 +3644,34 @@
         },
         {
           "date": "2026-12-20",
-          "value": 5
+          "value": 4
         }
       ],
       "summary": {
-        "latest": 5,
+        "latest": 4,
         "avg": 5.2,
         "change_pct": 12.5
       },
       "rising_queries": [
         {
-          "query": "celine dion prevente",
-          "value": 64800
-        },
-        {
           "query": "axs celine dion",
-          "value": 36600
+          "value": 36650
         },
         {
-          "query": "axs",
-          "value": 21100
-        },
-        {
-          "query": "celine dion dansons",
+          "query": "celine dion paris 2027",
           "value": 19400
         },
         {
-          "query": "celine dion paris tickets",
-          "value": 19400
+          "query": "celine dion tickets 2027",
+          "value": 12000
+        },
+        {
+          "query": "ticketmaster celine dion",
+          "value": 10350
+        },
+        {
+          "query": "celine dion concert 2027",
+          "value": 10100
         }
       ]
     },
@@ -3833,7 +3833,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-09-20",
@@ -3861,7 +3861,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-11-08",
@@ -3895,28 +3895,28 @@
       "summary": {
         "latest": 2,
         "avg": 1.9,
-        "change_pct": 0.0
+        "change_pct": 14.3
       },
       "rising_queries": [
         {
           "query": "loewe tim burton",
-          "value": 15850
+          "value": 15300
         },
         {
           "query": "loewe nightmare before christmas",
-          "value": 7350
+          "value": 8350
         },
         {
           "query": "loewe aire sutileza elixir",
-          "value": 3650
+          "value": 3750
         },
         {
-          "query": "loewe amazona 180",
-          "value": 2650
+          "query": "loewe moonlight",
+          "value": 450
         },
         {
-          "query": "loewe amazona",
-          "value": 250
+          "query": "loewe hand cream",
+          "value": 450
         }
       ]
     },
@@ -4102,7 +4102,7 @@
         },
         {
           "date": "2026-10-25",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-11-01",
@@ -4139,17 +4139,17 @@
       ],
       "summary": {
         "latest": 3,
-        "avg": 3.3,
+        "avg": 3.2,
         "change_pct": 0.0
       },
       "rising_queries": [
         {
           "query": "miu lê bị bắt",
-          "value": 12600
+          "value": 8950
         },
         {
           "query": "miu miu fleur de lait",
-          "value": 650
+          "value": 600
         },
         {
           "query": "miu natsha",
@@ -4160,7 +4160,7 @@
           "value": 250
         },
         {
-          "query": "new balance miu miu mules",
+          "query": "miu lê",
           "value": 250
         }
       ]
@@ -4259,7 +4259,7 @@
         },
         {
           "date": "2026-05-24",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-05-31",
@@ -4390,22 +4390,22 @@
       "rising_queries": [
         {
           "query": "tom ford taormina orange",
-          "value": 2850
+          "value": 3100
         },
         {
           "query": "tom ford tobacco chocolate",
-          "value": 1800
+          "value": 1850
         },
         {
           "query": "tom ford figue érotique",
-          "value": 1250
-        },
-        {
-          "query": "tom ford eyewear",
-          "value": 200
+          "value": 1200
         },
         {
           "query": "lip color tom ford",
+          "value": 200
+        },
+        {
+          "query": "tom ford eyewear",
           "value": 200
         }
       ]
@@ -4516,7 +4516,7 @@
         },
         {
           "date": "2026-06-14",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-06-21",
@@ -4552,7 +4552,7 @@
         },
         {
           "date": "2026-08-16",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-08-23",
@@ -4634,24 +4634,24 @@
       },
       "rising_queries": [
         {
-          "query": "how do alexander mcqueen sneakers fit",
-          "value": 2200
-        },
-        {
           "query": "alexander mcqueen killed himself",
           "value": 1550
         },
         {
-          "query": "alexander mcqueen sneakers femme",
-          "value": 550
+          "query": "how do alexander mcqueen sneakers fit",
+          "value": 1350
         },
         {
-          "query": "alexander mcqueen coats",
-          "value": 400
+          "query": "alexander mcqueen sneakers femme",
+          "value": 500
         },
         {
           "query": "alexander mcqueen sneakers sizing",
-          "value": 400
+          "value": 500
+        },
+        {
+          "query": "alexander mcqueen coats",
+          "value": 450
         }
       ]
     },
@@ -4745,7 +4745,7 @@
         },
         {
           "date": "2026-05-17",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-05-24",
@@ -5069,11 +5069,11 @@
         },
         {
           "date": "2026-11-08",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-11-15",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-11-22",
@@ -5099,28 +5099,28 @@
       "summary": {
         "latest": 3,
         "avg": 1.8,
-        "change_pct": 9.1
+        "change_pct": 33.3
       },
       "rising_queries": [
+        {
+          "query": "drop box",
+          "value": 2500
+        },
         {
           "query": "lululemon",
           "value": 300
         },
         {
           "query": "moncler for men",
-          "value": 200
+          "value": 190
         },
         {
-          "query": "moncler sunglasses",
-          "value": 100
+          "query": "balenciaga",
+          "value": 120
         },
         {
           "query": "moncler grenoble jacket",
-          "value": 90
-        },
-        {
-          "query": "moncler genius",
-          "value": 80
+          "value": 110
         }
       ]
     },
@@ -5190,7 +5190,7 @@
         },
         {
           "date": "2026-04-05",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-04-12",
@@ -5206,7 +5206,7 @@
         },
         {
           "date": "2026-05-03",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-05-10",
@@ -5274,7 +5274,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-09-06",
@@ -5349,15 +5349,11 @@
       "rising_queries": [
         {
           "query": "brunello cucinelli ricordo",
-          "value": 18450
+          "value": 19000
         },
         {
           "query": "brunello cucinelli cashmere sweater",
           "value": 300
-        },
-        {
-          "query": "brunello cucinelli sweater",
-          "value": 200
         },
         {
           "query": "brunello cucinelli kids",
@@ -5365,7 +5361,11 @@
         },
         {
           "query": "brunello cucinelli shirt",
-          "value": 180
+          "value": 200
+        },
+        {
+          "query": "brunello cucinelli sweater",
+          "value": 200
         }
       ]
     },
@@ -5597,19 +5597,19 @@
           "value": 400
         },
         {
-          "query": "loro piana casquette",
-          "value": 200
+          "query": "casquette loro piana",
+          "value": 250
         },
         {
           "query": "loro piana shirt",
-          "value": 200
+          "value": 190
         },
         {
           "query": "loro piana pet",
-          "value": 170
+          "value": 180
         },
         {
-          "query": "loro piana sandals",
+          "query": "ralph lauren",
           "value": 140
         }
       ]
@@ -5676,11 +5676,11 @@
         },
         {
           "date": "2026-03-29",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-04-05",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-04-12",
@@ -5712,7 +5712,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-06-07",
@@ -5839,23 +5839,23 @@
       "rising_queries": [
         {
           "query": "hm stella mccartney 2026",
-          "value": 56150
+          "value": 55500
+        },
+        {
+          "query": "stella mccartney h&m 2026",
+          "value": 5850
         },
         {
           "query": "stella mccartney reaction taylor swift",
-          "value": 4850
+          "value": 5100
         },
         {
-          "query": "h&m stella mccartney 2026",
-          "value": 3000
+          "query": "stella mccartney bugaboo",
+          "value": 4500
         },
         {
           "query": "h&m stella mccartney jeans",
-          "value": 3000
-        },
-        {
-          "query": "bugaboo stella mccartney",
-          "value": 2800
+          "value": 3300
         }
       ]
     },
@@ -5877,7 +5877,7 @@
         },
         {
           "date": "2026-01-11",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-01-18",
@@ -5897,7 +5897,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-02-22",
@@ -5913,7 +5913,7 @@
         },
         {
           "date": "2026-03-15",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-03-22",
@@ -5949,7 +5949,7 @@
         },
         {
           "date": "2026-05-17",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-05-24",
@@ -5961,11 +5961,11 @@
         },
         {
           "date": "2026-06-07",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-06-14",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-06-21",
@@ -5985,7 +5985,7 @@
         },
         {
           "date": "2026-07-19",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-07-26",
@@ -6084,14 +6084,14 @@
       "rising_queries": [
         {
           "query": "เสื้อ acne studios",
-          "value": 500
+          "value": 450
         },
         {
           "query": "scuffers hoodie",
           "value": 350
         },
         {
-          "query": "subdued",
+          "query": "acne studios t-shirt long sleeve",
           "value": 350
         },
         {
@@ -6099,7 +6099,7 @@
           "value": 350
         },
         {
-          "query": "acne studios tröja",
+          "query": "acne studios long sleeve",
           "value": 350
         }
       ]
@@ -6218,11 +6218,11 @@
         },
         {
           "date": "2026-06-28",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-07-05",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-07-12",
@@ -6294,11 +6294,11 @@
         },
         {
           "date": "2026-11-08",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-11-15",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-11-22",
@@ -6328,24 +6328,24 @@
       },
       "rising_queries": [
         {
-          "query": "jacquemus france maillot",
-          "value": 95350
+          "query": "maillot france jacquemus",
+          "value": 107750
         },
         {
-          "query": "maillot equipe de france jacquemus",
-          "value": 70400
+          "query": "jacquemus france",
+          "value": 1200
         },
         {
-          "query": "equipe de france jacquemus",
-          "value": 60950
+          "query": "jacquemus nike moon shoe",
+          "value": 300
         },
         {
-          "query": "fff jacquemus",
-          "value": 9550
+          "query": "jacquemus moon shoe",
+          "value": 250
         },
         {
-          "query": "jacquemus france jersey",
-          "value": 9450
+          "query": "nike x jacquemus",
+          "value": 130
         }
       ]
     },
@@ -6355,7 +6355,7 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2025-12-28",
@@ -6578,7 +6578,7 @@
         },
         {
           "query": "ami paris kids",
-          "value": 90
+          "value": 80
         },
         {
           "query": "ami paris women",
@@ -6586,7 +6586,7 @@
         },
         {
           "query": "ami paris men",
-          "value": 60
+          "value": 70
         },
         {
           "query": "ami paris shoes",
@@ -6668,7 +6668,7 @@
         },
         {
           "date": "2026-04-19",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-04-26",
@@ -6819,11 +6819,11 @@
       "rising_queries": [
         {
           "query": "lost eden maison margiela",
-          "value": 24900
+          "value": 25300
         },
         {
           "query": "chasing sunsets maison margiela",
-          "value": 10000
+          "value": 11750
         },
         {
           "query": "maison margiela replica lazy sunday morning eau de toilette",
@@ -6831,11 +6831,11 @@
         },
         {
           "query": "maison margiela replica sailing day",
-          "value": 110
+          "value": 100
         },
         {
-          "query": "maison margiela bracelet",
-          "value": 110
+          "query": "maison margiela bag",
+          "value": 100
         }
       ]
     },
@@ -7063,12 +7063,12 @@
       },
       "rising_queries": [
         {
-          "query": "rick owens ramones sizing",
-          "value": 450
+          "query": "rick owens geobasket fit",
+          "value": 500
         },
         {
-          "query": "rick owens geobasket fit",
-          "value": 400
+          "query": "rick owens ramones sizing",
+          "value": 450
         },
         {
           "query": "rick owens jackets",
@@ -7226,7 +7226,7 @@
         },
         {
           "date": "2026-08-16",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-08-23",
@@ -7238,7 +7238,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-09-13",
@@ -7294,7 +7294,7 @@
         },
         {
           "date": "2026-12-13",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-12-20",
@@ -7313,7 +7313,7 @@
         },
         {
           "query": "dolce & gabbana jackets",
-          "value": 350
+          "value": 300
         },
         {
           "query": "dolce & gabbana dresses",
@@ -7321,11 +7321,11 @@
         },
         {
           "query": "dolce & gabbana sandals",
-          "value": 300
+          "value": 250
         },
         {
           "query": "dolce & gabbana light blue eau de toilette spray",
-          "value": 300
+          "value": 250
         }
       ]
     },
@@ -7559,19 +7559,19 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 71
+          "value": 67
         },
         {
           "date": "2025-12-28",
-          "value": 57
-        },
-        {
-          "date": "2026-01-04",
           "value": 59
         },
         {
+          "date": "2026-01-04",
+          "value": 61
+        },
+        {
           "date": "2026-01-11",
-          "value": 60
+          "value": 61
         },
         {
           "date": "2026-01-18",
@@ -7579,19 +7579,19 @@
         },
         {
           "date": "2026-01-25",
-          "value": 56
+          "value": 58
         },
         {
           "date": "2026-02-01",
-          "value": 55
-        },
-        {
-          "date": "2026-02-08",
           "value": 57
         },
         {
+          "date": "2026-02-08",
+          "value": 61
+        },
+        {
           "date": "2026-02-15",
-          "value": 60
+          "value": 61
         },
         {
           "date": "2026-02-22",
@@ -7599,11 +7599,11 @@
         },
         {
           "date": "2026-03-01",
-          "value": 61
+          "value": 63
         },
         {
           "date": "2026-03-08",
-          "value": 64
+          "value": 62
         },
         {
           "date": "2026-03-15",
@@ -7615,15 +7615,15 @@
         },
         {
           "date": "2026-03-29",
-          "value": 94
+          "value": 100
         },
         {
           "date": "2026-04-05",
-          "value": 100
+          "value": 99
         },
         {
           "date": "2026-04-12",
-          "value": 100
+          "value": 97
         },
         {
           "date": "2026-04-19",
@@ -7631,19 +7631,19 @@
         },
         {
           "date": "2026-04-26",
-          "value": 87
+          "value": 88
         },
         {
           "date": "2026-05-03",
-          "value": 93
-        },
-        {
-          "date": "2026-05-10",
           "value": 92
         },
         {
+          "date": "2026-05-10",
+          "value": 90
+        },
+        {
           "date": "2026-05-17",
-          "value": 78
+          "value": 77
         },
         {
           "date": "2026-05-24",
@@ -7651,11 +7651,11 @@
         },
         {
           "date": "2026-05-31",
-          "value": 79
+          "value": 80
         },
         {
           "date": "2026-06-07",
-          "value": 72
+          "value": 70
         },
         {
           "date": "2026-06-14",
@@ -7663,7 +7663,7 @@
         },
         {
           "date": "2026-06-21",
-          "value": 63
+          "value": 64
         },
         {
           "date": "2026-06-28",
@@ -7671,27 +7671,27 @@
         },
         {
           "date": "2026-07-05",
-          "value": 61
-        },
-        {
-          "date": "2026-07-12",
           "value": 60
         },
         {
+          "date": "2026-07-12",
+          "value": 61
+        },
+        {
           "date": "2026-07-19",
-          "value": 63
+          "value": 64
         },
         {
           "date": "2026-07-26",
-          "value": 63
+          "value": 64
         },
         {
           "date": "2026-08-02",
-          "value": 62
+          "value": 61
         },
         {
           "date": "2026-08-09",
-          "value": 65
+          "value": 66
         },
         {
           "date": "2026-08-16",
@@ -7699,35 +7699,35 @@
         },
         {
           "date": "2026-08-23",
-          "value": 72
+          "value": 70
         },
         {
           "date": "2026-08-30",
-          "value": 74
+          "value": 71
         },
         {
           "date": "2026-09-06",
-          "value": 65
-        },
-        {
-          "date": "2026-09-13",
-          "value": 61
-        },
-        {
-          "date": "2026-09-20",
           "value": 68
         },
         {
+          "date": "2026-09-13",
+          "value": 59
+        },
+        {
+          "date": "2026-09-20",
+          "value": 71
+        },
+        {
           "date": "2026-09-27",
-          "value": 62
+          "value": 63
         },
         {
           "date": "2026-10-04",
-          "value": 56
+          "value": 57
         },
         {
           "date": "2026-10-11",
-          "value": 54
+          "value": 55
         },
         {
           "date": "2026-10-18",
@@ -7743,7 +7743,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 57
+          "value": 56
         },
         {
           "date": "2026-11-15",
@@ -7751,50 +7751,50 @@
         },
         {
           "date": "2026-11-22",
-          "value": 82
+          "value": 81
         },
         {
           "date": "2026-11-29",
-          "value": 67
+          "value": 70
         },
         {
           "date": "2026-12-06",
-          "value": 65
+          "value": 66
         },
         {
           "date": "2026-12-13",
-          "value": 68
+          "value": 66
         },
         {
           "date": "2026-12-20",
-          "value": 65
+          "value": 68
         }
       ],
       "summary": {
-        "latest": 65,
-        "avg": 67.9,
-        "change_pct": 4.3
+        "latest": 68,
+        "avg": 68.2,
+        "change_pct": 7.1
       },
       "rising_queries": [
         {
           "query": "nike mind slides",
-          "value": 5100
+          "value": 4650
         },
         {
           "query": "nike mind 001",
-          "value": 5050
+          "value": 4400
         },
         {
           "query": "nike mind 002",
-          "value": 3200
+          "value": 3000
         },
         {
           "query": "nike mind",
-          "value": 2950
+          "value": 2800
         },
         {
           "query": "nike mid 001",
-          "value": 2450
+          "value": 2200
         }
       ]
     },
@@ -7808,7 +7808,7 @@
         },
         {
           "date": "2025-12-28",
-          "value": 36
+          "value": 38
         },
         {
           "date": "2026-01-04",
@@ -7824,11 +7824,11 @@
         },
         {
           "date": "2026-01-25",
-          "value": 36
+          "value": 37
         },
         {
           "date": "2026-02-01",
-          "value": 39
+          "value": 38
         },
         {
           "date": "2026-02-08",
@@ -7836,15 +7836,15 @@
         },
         {
           "date": "2026-02-15",
-          "value": 41
+          "value": 40
         },
         {
           "date": "2026-02-22",
-          "value": 43
+          "value": 42
         },
         {
           "date": "2026-03-01",
-          "value": 45
+          "value": 46
         },
         {
           "date": "2026-03-08",
@@ -7856,7 +7856,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 63
+          "value": 61
         },
         {
           "date": "2026-03-29",
@@ -7868,27 +7868,27 @@
         },
         {
           "date": "2026-04-12",
-          "value": 76
+          "value": 74
         },
         {
           "date": "2026-04-19",
-          "value": 67
+          "value": 69
         },
         {
           "date": "2026-04-26",
-          "value": 68
+          "value": 69
         },
         {
           "date": "2026-05-03",
-          "value": 77
-        },
-        {
-          "date": "2026-05-10",
           "value": 76
         },
         {
+          "date": "2026-05-10",
+          "value": 75
+        },
+        {
           "date": "2026-05-17",
-          "value": 61
+          "value": 56
         },
         {
           "date": "2026-05-24",
@@ -7896,7 +7896,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 61
+          "value": 62
         },
         {
           "date": "2026-06-07",
@@ -7904,19 +7904,19 @@
         },
         {
           "date": "2026-06-14",
-          "value": 52
+          "value": 53
         },
         {
           "date": "2026-06-21",
-          "value": 50
+          "value": 48
         },
         {
           "date": "2026-06-28",
-          "value": 45
+          "value": 46
         },
         {
           "date": "2026-07-05",
-          "value": 45
+          "value": 47
         },
         {
           "date": "2026-07-12",
@@ -7924,7 +7924,7 @@
         },
         {
           "date": "2026-07-19",
-          "value": 47
+          "value": 48
         },
         {
           "date": "2026-07-26",
@@ -7932,15 +7932,15 @@
         },
         {
           "date": "2026-08-02",
-          "value": 43
+          "value": 45
         },
         {
           "date": "2026-08-09",
-          "value": 46
+          "value": 45
         },
         {
           "date": "2026-08-16",
-          "value": 48
+          "value": 49
         },
         {
           "date": "2026-08-23",
@@ -7952,7 +7952,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 49
+          "value": 48
         },
         {
           "date": "2026-09-13",
@@ -7960,11 +7960,11 @@
         },
         {
           "date": "2026-09-20",
-          "value": 51
+          "value": 52
         },
         {
           "date": "2026-09-27",
-          "value": 45
+          "value": 44
         },
         {
           "date": "2026-10-04",
@@ -7980,11 +7980,11 @@
         },
         {
           "date": "2026-10-25",
-          "value": 36
+          "value": 38
         },
         {
           "date": "2026-11-01",
-          "value": 39
+          "value": 38
         },
         {
           "date": "2026-11-08",
@@ -7992,23 +7992,23 @@
         },
         {
           "date": "2026-11-15",
-          "value": 41
+          "value": 40
         },
         {
           "date": "2026-11-22",
-          "value": 52
+          "value": 51
         },
         {
           "date": "2026-11-29",
-          "value": 43
+          "value": 44
         },
         {
           "date": "2026-12-06",
-          "value": 40
+          "value": 41
         },
         {
           "date": "2026-12-13",
-          "value": 40
+          "value": 41
         },
         {
           "date": "2026-12-20",
@@ -8018,12 +8018,12 @@
       "summary": {
         "latest": 40,
         "avg": 48.5,
-        "change_pct": -5.8
+        "change_pct": -2.4
       },
       "rising_queries": [
         {
           "query": "adidas hyperboost edge",
-          "value": 7550
+          "value": 7500
         },
         {
           "query": "adidas men's adizero evo sl",
@@ -8034,12 +8034,12 @@
           "value": 400
         },
         {
-          "query": "adidas samba jane",
-          "value": 300
+          "query": "nike vomero plus",
+          "value": 400
         },
         {
-          "query": "adidas ballet flats",
-          "value": 180
+          "query": "adidas samba jane",
+          "value": 300
         }
       ]
     },
@@ -8085,7 +8085,7 @@
         },
         {
           "date": "2026-02-22",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-03-01",
@@ -8097,11 +8097,11 @@
         },
         {
           "date": "2026-03-15",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-03-22",
-          "value": 22
+          "value": 23
         },
         {
           "date": "2026-03-29",
@@ -8113,31 +8113,31 @@
         },
         {
           "date": "2026-04-12",
-          "value": 30
-        },
-        {
-          "date": "2026-04-19",
           "value": 29
         },
         {
-          "date": "2026-04-26",
+          "date": "2026-04-19",
           "value": 28
         },
         {
+          "date": "2026-04-26",
+          "value": 27
+        },
+        {
           "date": "2026-05-03",
-          "value": 33
+          "value": 34
         },
         {
           "date": "2026-05-10",
-          "value": 32
+          "value": 33
         },
         {
           "date": "2026-05-17",
-          "value": 22
+          "value": 23
         },
         {
           "date": "2026-05-24",
-          "value": 20
+          "value": 22
         },
         {
           "date": "2026-05-31",
@@ -8149,7 +8149,7 @@
         },
         {
           "date": "2026-06-14",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2026-06-21",
@@ -8165,11 +8165,11 @@
         },
         {
           "date": "2026-07-12",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-07-19",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-07-26",
@@ -8181,7 +8181,7 @@
         },
         {
           "date": "2026-08-09",
-          "value": 14
+          "value": 15
         },
         {
           "date": "2026-08-16",
@@ -8197,7 +8197,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 15
+          "value": 14
         },
         {
           "date": "2026-09-13",
@@ -8209,19 +8209,19 @@
         },
         {
           "date": "2026-09-27",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-10-04",
-          "value": 15
+          "value": 14
         },
         {
           "date": "2026-10-11",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-10-18",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-10-25",
@@ -8241,7 +8241,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 15
+          "value": 14
         },
         {
           "date": "2026-11-29",
@@ -8253,33 +8253,33 @@
         },
         {
           "date": "2026-12-13",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-12-20",
-          "value": 14
+          "value": 13
         }
       ],
       "summary": {
-        "latest": 14,
+        "latest": 13,
         "avg": 16.5,
-        "change_pct": 7.8
+        "change_pct": 6.0
       },
       "rising_queries": [
         {
           "query": "ford puma 2026",
-          "value": 800
+          "value": 850
         },
         {
           "query": "puma deviate nitro elite 4",
           "value": 750
         },
         {
-          "query": "puma deviate nitro 4",
-          "value": 700
+          "query": "puma babet",
+          "value": 650
         },
         {
-          "query": "puma babet",
+          "query": "puma deviate nitro 4",
           "value": 650
         },
         {
@@ -8322,7 +8322,7 @@
         },
         {
           "date": "2026-02-08",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-02-15",
@@ -8330,7 +8330,7 @@
         },
         {
           "date": "2026-02-22",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-03-01",
@@ -8362,19 +8362,19 @@
         },
         {
           "date": "2026-04-19",
-          "value": 22
-        },
-        {
-          "date": "2026-04-26",
           "value": 21
         },
         {
+          "date": "2026-04-26",
+          "value": 22
+        },
+        {
           "date": "2026-05-03",
-          "value": 29
+          "value": 30
         },
         {
           "date": "2026-05-10",
-          "value": 25
+          "value": 26
         },
         {
           "date": "2026-05-17",
@@ -8382,11 +8382,11 @@
         },
         {
           "date": "2026-05-24",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-05-31",
-          "value": 12
+          "value": 11
         },
         {
           "date": "2026-06-07",
@@ -8398,7 +8398,7 @@
         },
         {
           "date": "2026-06-21",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-06-28",
@@ -8410,7 +8410,7 @@
         },
         {
           "date": "2026-07-12",
-          "value": 4
+          "value": 3
         },
         {
           "date": "2026-07-19",
@@ -8434,11 +8434,11 @@
         },
         {
           "date": "2026-08-23",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-08-30",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-09-06",
@@ -8446,7 +8446,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-09-20",
@@ -8502,34 +8502,34 @@
         },
         {
           "date": "2026-12-20",
-          "value": 3
+          "value": 4
         }
       ],
       "summary": {
-        "latest": 3,
+        "latest": 4,
         "avg": 7.5,
-        "change_pct": -11.8
+        "change_pct": -5.9
       },
       "rising_queries": [
         {
           "query": "under armour band fitness tracker",
-          "value": 36050
+          "value": 21800
+        },
+        {
+          "query": "under armour men's tech short sleeve t-shirt",
+          "value": 4400
         },
         {
           "query": "under armour men's rival fleece hoodie",
-          "value": 4000
+          "value": 3850
         },
         {
           "query": "under armour women's leggings",
-          "value": 1300
+          "value": 1250
         },
         {
           "query": "under armour backpack",
-          "value": 600
-        },
-        {
-          "query": "under armour jacket",
-          "value": 550
+          "value": 650
         }
       ]
     },
@@ -8543,7 +8543,7 @@
         },
         {
           "date": "2025-12-28",
-          "value": 17
+          "value": 18
         },
         {
           "date": "2026-01-04",
@@ -8555,7 +8555,7 @@
         },
         {
           "date": "2026-01-18",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-01-25",
@@ -8563,7 +8563,7 @@
         },
         {
           "date": "2026-02-01",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2026-02-08",
@@ -8575,15 +8575,15 @@
         },
         {
           "date": "2026-02-22",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-03-01",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-03-08",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-03-15",
@@ -8591,23 +8591,23 @@
         },
         {
           "date": "2026-03-22",
-          "value": 28
+          "value": 29
         },
         {
           "date": "2026-03-29",
-          "value": 31
-        },
-        {
-          "date": "2026-04-05",
           "value": 34
         },
         {
+          "date": "2026-04-05",
+          "value": 37
+        },
+        {
           "date": "2026-04-12",
-          "value": 35
+          "value": 36
         },
         {
           "date": "2026-04-19",
-          "value": 35
+          "value": 34
         },
         {
           "date": "2026-04-26",
@@ -8615,15 +8615,15 @@
         },
         {
           "date": "2026-05-03",
-          "value": 38
+          "value": 39
         },
         {
           "date": "2026-05-10",
-          "value": 34
+          "value": 36
         },
         {
           "date": "2026-05-17",
-          "value": 26
+          "value": 27
         },
         {
           "date": "2026-05-24",
@@ -8631,7 +8631,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 24
+          "value": 25
         },
         {
           "date": "2026-06-07",
@@ -8655,15 +8655,15 @@
         },
         {
           "date": "2026-07-12",
-          "value": 17
+          "value": 16
         },
         {
           "date": "2026-07-19",
-          "value": 17
+          "value": 18
         },
         {
           "date": "2026-07-26",
-          "value": 19
+          "value": 18
         },
         {
           "date": "2026-08-02",
@@ -8691,11 +8691,11 @@
         },
         {
           "date": "2026-09-13",
-          "value": 17
+          "value": 18
         },
         {
           "date": "2026-09-20",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-09-27",
@@ -8711,7 +8711,7 @@
         },
         {
           "date": "2026-10-18",
-          "value": 14
+          "value": 15
         },
         {
           "date": "2026-10-25",
@@ -8719,7 +8719,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 14
+          "value": 15
         },
         {
           "date": "2026-11-08",
@@ -8731,7 +8731,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 21
+          "value": 20
         },
         {
           "date": "2026-11-29",
@@ -8747,33 +8747,33 @@
         },
         {
           "date": "2026-12-20",
-          "value": 17
+          "value": 16
         }
       ],
       "summary": {
-        "latest": 17,
-        "avg": 20.3,
-        "change_pct": 1.5
+        "latest": 16,
+        "avg": 20.6,
+        "change_pct": 0.0
       },
       "rising_queries": [
         {
           "query": "new balance women's 1080v15",
-          "value": 13700
+          "value": 17100
         },
         {
           "query": "new balance ellipse",
-          "value": 6350
+          "value": 6300
         },
         {
           "query": "new balance men's fresh foam x more v6",
-          "value": 3400
+          "value": 3550
         },
         {
           "query": "new balance women's wx608v5 sneaker",
-          "value": 2550
+          "value": 2500
         },
         {
-          "query": "new balance women's fresh foam arishi v4",
+          "query": "new balance men's fuelcell rebel v5",
           "value": 1100
         }
       ]
@@ -8804,7 +8804,7 @@
         },
         {
           "date": "2026-01-25",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-02-01",
@@ -8820,7 +8820,7 @@
         },
         {
           "date": "2026-02-22",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-03-01",
@@ -8836,7 +8836,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-03-29",
@@ -8848,7 +8848,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-04-19",
@@ -8876,7 +8876,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-06-07",
@@ -8884,7 +8884,7 @@
         },
         {
           "date": "2026-06-14",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-06-21",
@@ -8904,7 +8904,7 @@
         },
         {
           "date": "2026-07-19",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-07-26",
@@ -8928,7 +8928,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-09-06",
@@ -8968,7 +8968,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-11-15",
@@ -8998,28 +8998,28 @@
       "summary": {
         "latest": 9,
         "avg": 10.8,
-        "change_pct": -7.5
+        "change_pct": -9.8
       },
       "rising_queries": [
         {
-          "query": "asics men's gel-nimbus 28",
-          "value": 15750
-        },
-        {
-          "query": "asics gel-nimbus 28",
-          "value": 5550
-        },
-        {
-          "query": "cotopaxi",
-          "value": 2650
-        },
-        {
           "query": "asics men's noosa tri 16",
-          "value": 2150
+          "value": 2200
         },
         {
           "query": "asics gel kayano 33",
-          "value": 2100
+          "value": 2050
+        },
+        {
+          "query": "asics gel nimbus 28",
+          "value": 1300
+        },
+        {
+          "query": "asics trabuco 14",
+          "value": 1300
+        },
+        {
+          "query": "asics nimbus 28",
+          "value": 1250
         }
       ]
     },
@@ -9033,7 +9033,7 @@
         },
         {
           "date": "2025-12-28",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-01-04",
@@ -9085,7 +9085,7 @@
         },
         {
           "date": "2026-03-29",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-04-05",
@@ -9093,11 +9093,11 @@
         },
         {
           "date": "2026-04-12",
-          "value": 17
+          "value": 19
         },
         {
           "date": "2026-04-19",
-          "value": 17
+          "value": 16
         },
         {
           "date": "2026-04-26",
@@ -9145,7 +9145,7 @@
         },
         {
           "date": "2026-07-12",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-07-19",
@@ -9181,7 +9181,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-09-20",
@@ -9248,19 +9248,19 @@
       "rising_queries": [
         {
           "query": "reebok yoga mat",
-          "value": 7900
+          "value": 8450
         },
         {
           "query": "reebok women's club c 85",
-          "value": 1200
+          "value": 1250
+        },
+        {
+          "query": "reebok logo",
+          "value": 500
         },
         {
           "query": "under armour",
           "value": 250
-        },
-        {
-          "query": "reebok sneakers",
-          "value": 190
         },
         {
           "query": "reebok running shoes",
@@ -9274,7 +9274,7 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2025-12-28",
@@ -9282,7 +9282,7 @@
         },
         {
           "date": "2026-01-04",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-01-11",
@@ -9290,7 +9290,7 @@
         },
         {
           "date": "2026-01-18",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-01-25",
@@ -9334,11 +9334,11 @@
         },
         {
           "date": "2026-04-05",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-04-12",
-          "value": 12
+          "value": 13
         },
         {
           "date": "2026-04-19",
@@ -9362,7 +9362,7 @@
         },
         {
           "date": "2026-05-24",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-05-31",
@@ -9378,7 +9378,7 @@
         },
         {
           "date": "2026-06-21",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-06-28",
@@ -9418,7 +9418,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-09-06",
@@ -9462,11 +9462,11 @@
         },
         {
           "date": "2026-11-15",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-11-22",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-11-29",
@@ -9488,28 +9488,28 @@
       "summary": {
         "latest": 10,
         "avg": 9.3,
-        "change_pct": 2.4
+        "change_pct": 7.7
       },
       "rising_queries": [
         {
-          "query": "philips airfryer",
-          "value": 7050
+          "query": "lululemon the mat",
+          "value": 700
         },
         {
-          "query": "スカイ スキャナー",
-          "value": 5850
+          "query": "lululemon stockholm",
+          "value": 350
         },
         {
-          "query": "eurostar",
-          "value": 3950
+          "query": "lululemon amsterdam",
+          "value": 250
         },
         {
-          "query": "lenovo legion",
-          "value": 2600
+          "query": "lululemon copenhagen",
+          "value": 250
         },
         {
-          "query": "lenovo",
-          "value": 1850
+          "query": "lululemon new zealand",
+          "value": 190
         }
       ]
     },
@@ -9523,7 +9523,7 @@
         },
         {
           "date": "2025-12-28",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-01-04",
@@ -9563,7 +9563,7 @@
         },
         {
           "date": "2026-03-08",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-03-15",
@@ -9583,7 +9583,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-04-19",
@@ -9659,7 +9659,7 @@
         },
         {
           "date": "2026-08-23",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-08-30",
@@ -9732,16 +9732,24 @@
       ],
       "summary": {
         "latest": 4,
-        "avg": 5.6,
+        "avg": 5.7,
         "change_pct": 0.0
       },
       "rising_queries": [
         {
           "query": "on running shorts",
-          "value": 60
+          "value": 80
+        },
+        {
+          "query": "exercise",
+          "value": 70
         },
         {
           "query": "on running shoes women",
+          "value": 50
+        },
+        {
+          "query": "best running shoes",
           "value": 50
         }
       ]
@@ -9772,7 +9780,7 @@
         },
         {
           "date": "2026-01-25",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-02-01",
@@ -9804,11 +9812,11 @@
         },
         {
           "date": "2026-03-22",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-03-29",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-04-05",
@@ -9820,7 +9828,7 @@
         },
         {
           "date": "2026-04-19",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-04-26",
@@ -9832,7 +9840,7 @@
         },
         {
           "date": "2026-05-10",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-05-17",
@@ -9916,7 +9924,7 @@
         },
         {
           "date": "2026-10-04",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-10-11",
@@ -9924,7 +9932,7 @@
         },
         {
           "date": "2026-10-18",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-10-25",
@@ -9944,11 +9952,11 @@
         },
         {
           "date": "2026-11-22",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-11-29",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-12-06",
@@ -9966,20 +9974,20 @@
       "summary": {
         "latest": 7,
         "avg": 5.7,
-        "change_pct": 7.4
+        "change_pct": 0.0
       },
       "rising_queries": [
         {
           "query": "salomon aero glide 4 grvl",
-          "value": 3300
+          "value": 3150
         },
         {
           "query": "salomon aero glide 4",
-          "value": 2000
+          "value": 2050
         },
         {
           "query": "salomon ultra glide 4",
-          "value": 950
+          "value": 900
         },
         {
           "query": "bruno salomon",
@@ -9987,7 +9995,7 @@
         },
         {
           "query": "salomon genesis 2",
-          "value": 400
+          "value": 350
         }
       ]
     },
@@ -10005,7 +10013,7 @@
         },
         {
           "date": "2026-01-04",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-01-11",
@@ -10021,7 +10029,7 @@
         },
         {
           "date": "2026-02-01",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-02-08",
@@ -10057,7 +10065,7 @@
         },
         {
           "date": "2026-04-05",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-04-12",
@@ -10077,7 +10085,7 @@
         },
         {
           "date": "2026-05-10",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-05-17",
@@ -10101,7 +10109,7 @@
         },
         {
           "date": "2026-06-21",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-06-28",
@@ -10149,11 +10157,11 @@
         },
         {
           "date": "2026-09-13",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-09-20",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-09-27",
@@ -10173,7 +10181,7 @@
         },
         {
           "date": "2026-10-25",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-11-01",
@@ -10189,11 +10197,11 @@
         },
         {
           "date": "2026-11-22",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-11-29",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-12-06",
@@ -10211,28 +10219,28 @@
       "summary": {
         "latest": 5,
         "avg": 5.4,
-        "change_pct": 0.0
+        "change_pct": -9.1
       },
       "rising_queries": [
         {
-          "query": "patagonia men's lightweight synchilla snap-t fleece pullover",
-          "value": 3000
-        },
-        {
           "query": "patagonia women's retro pile shacket",
-          "value": 2250
-        },
-        {
-          "query": "patagonia women's lightweight synchilla snap-t fleece pullover",
-          "value": 2150
-        },
-        {
-          "query": "patagonia men's synchilla fleece jacket",
-          "value": 1900
+          "value": 2100
         },
         {
           "query": "patagonia women's better sweater 1/4 zip",
-          "value": 1900
+          "value": 1750
+        },
+        {
+          "query": "patagonia men's synchilla fleece jacket",
+          "value": 1750
+        },
+        {
+          "query": "patagonia women's los gatos 1/4 zip",
+          "value": 1400
+        },
+        {
+          "query": "patagonia men's better sweater 1/4 zip",
+          "value": 1000
         }
       ]
     },
@@ -10262,7 +10270,7 @@
         },
         {
           "date": "2026-01-25",
-          "value": 4
+          "value": 3
         },
         {
           "date": "2026-02-01",
@@ -10370,7 +10378,7 @@
         },
         {
           "date": "2026-08-02",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-08-09",
@@ -10402,7 +10410,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-10-04",
@@ -10455,29 +10463,29 @@
       ],
       "summary": {
         "latest": 4,
-        "avg": 3.7,
+        "avg": 3.8,
         "change_pct": 0.0
       },
       "rising_queries": [
         {
-          "query": "the north face men's clement triclimate jacket",
-          "value": 1950
-        },
-        {
           "query": "the north face men's willow stretch jacket",
-          "value": 1850
+          "value": 2400
         },
         {
           "query": "the north face jester backpack",
-          "value": 350
-        },
-        {
-          "query": "under armour",
-          "value": 250
+          "value": 450
         },
         {
           "query": "the north face borealis backpack",
+          "value": 250
+        },
+        {
+          "query": "under armour",
           "value": 200
+        },
+        {
+          "query": "the north face jester",
+          "value": 190
         }
       ]
     },
@@ -10499,7 +10507,7 @@
         },
         {
           "date": "2026-01-11",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-01-18",
@@ -10535,7 +10543,7 @@
         },
         {
           "date": "2026-03-15",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-03-22",
@@ -10587,11 +10595,11 @@
         },
         {
           "date": "2026-06-14",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-06-21",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-06-28",
@@ -10639,7 +10647,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-09-20",
@@ -10710,19 +10718,19 @@
         },
         {
           "query": "arc'teryx delta hoody men's",
-          "value": 450
-        },
-        {
-          "query": "arc'teryx beta sl jacket women's",
           "value": 350
         },
         {
-          "query": "arc'teryx atom hoody men's",
+          "query": "arc'teryx brize 25",
           "value": 300
         },
         {
-          "query": "arc'teryx beta sl jacket",
-          "value": 140
+          "query": "arc'teryx beta jacket men's",
+          "value": 300
+        },
+        {
+          "query": "arc'teryx atom hoody men's",
+          "value": 250
         }
       ]
     },
@@ -10732,7 +10740,7 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2025-12-28",
@@ -10748,15 +10756,15 @@
         },
         {
           "date": "2026-01-18",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-01-25",
-          "value": 19
+          "value": 20
         },
         {
           "date": "2026-02-01",
-          "value": 19
+          "value": 20
         },
         {
           "date": "2026-02-08",
@@ -10768,7 +10776,7 @@
         },
         {
           "date": "2026-02-22",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-03-01",
@@ -10784,7 +10792,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-03-29",
@@ -10792,7 +10800,7 @@
         },
         {
           "date": "2026-04-05",
-          "value": 22
+          "value": 23
         },
         {
           "date": "2026-04-12",
@@ -10808,15 +10816,15 @@
         },
         {
           "date": "2026-05-03",
-          "value": 24
+          "value": 27
         },
         {
           "date": "2026-05-10",
-          "value": 23
+          "value": 22
         },
         {
           "date": "2026-05-17",
-          "value": 18
+          "value": 19
         },
         {
           "date": "2026-05-24",
@@ -10824,7 +10832,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 19
+          "value": 20
         },
         {
           "date": "2026-06-07",
@@ -10832,7 +10840,7 @@
         },
         {
           "date": "2026-06-14",
-          "value": 22
+          "value": 20
         },
         {
           "date": "2026-06-21",
@@ -10840,7 +10848,7 @@
         },
         {
           "date": "2026-06-28",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-07-05",
@@ -10860,7 +10868,7 @@
         },
         {
           "date": "2026-08-02",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2026-08-09",
@@ -10872,7 +10880,7 @@
         },
         {
           "date": "2026-08-23",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-08-30",
@@ -10884,7 +10892,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 19
+          "value": 20
         },
         {
           "date": "2026-09-20",
@@ -10892,7 +10900,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-10-04",
@@ -10916,7 +10924,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-11-15",
@@ -10928,7 +10936,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 15
+          "value": 14
         },
         {
           "date": "2026-12-06",
@@ -10936,7 +10944,7 @@
         },
         {
           "date": "2026-12-13",
-          "value": 13
+          "value": 14
         },
         {
           "date": "2026-12-20",
@@ -10945,21 +10953,21 @@
       ],
       "summary": {
         "latest": 12,
-        "avg": 17.5,
-        "change_pct": 0.0
+        "avg": 17.6,
+        "change_pct": -1.8
       },
       "rising_queries": [
         {
           "query": "ruby tuesday store closures columbia",
-          "value": 6400
+          "value": 6300
         },
         {
           "query": "columbia women's freezer iii dress",
-          "value": 2400
+          "value": 2300
         },
         {
           "query": "columbia men's powder pass hooded jacket",
-          "value": 1550
+          "value": 1500
         },
         {
           "query": "columbia world cup",
@@ -10977,23 +10985,23 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 41
+          "value": 40
         },
         {
           "date": "2025-12-28",
-          "value": 37
+          "value": 38
         },
         {
           "date": "2026-01-04",
-          "value": 36
+          "value": 35
         },
         {
           "date": "2026-01-11",
-          "value": 32
+          "value": 31
         },
         {
           "date": "2026-01-18",
-          "value": 31
+          "value": 33
         },
         {
           "date": "2026-01-25",
@@ -11005,7 +11013,7 @@
         },
         {
           "date": "2026-02-08",
-          "value": 29
+          "value": 28
         },
         {
           "date": "2026-02-15",
@@ -11013,27 +11021,27 @@
         },
         {
           "date": "2026-02-22",
-          "value": 29
+          "value": 28
         },
         {
           "date": "2026-03-01",
-          "value": 29
+          "value": 30
         },
         {
           "date": "2026-03-08",
-          "value": 32
+          "value": 33
         },
         {
           "date": "2026-03-15",
-          "value": 32
+          "value": 31
         },
         {
           "date": "2026-03-22",
-          "value": 37
+          "value": 38
         },
         {
           "date": "2026-03-29",
-          "value": 40
+          "value": 41
         },
         {
           "date": "2026-04-05",
@@ -11041,7 +11049,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 43
+          "value": 42
         },
         {
           "date": "2026-04-19",
@@ -11049,7 +11057,7 @@
         },
         {
           "date": "2026-04-26",
-          "value": 43
+          "value": 42
         },
         {
           "date": "2026-05-03",
@@ -11057,11 +11065,11 @@
         },
         {
           "date": "2026-05-10",
-          "value": 48
+          "value": 46
         },
         {
           "date": "2026-05-17",
-          "value": 38
+          "value": 39
         },
         {
           "date": "2026-05-24",
@@ -11069,23 +11077,23 @@
         },
         {
           "date": "2026-05-31",
-          "value": 41
+          "value": 37
         },
         {
           "date": "2026-06-07",
-          "value": 32
+          "value": 31
         },
         {
           "date": "2026-06-14",
-          "value": 31
+          "value": 32
         },
         {
           "date": "2026-06-21",
-          "value": 38
+          "value": 39
         },
         {
           "date": "2026-06-28",
-          "value": 31
+          "value": 32
         },
         {
           "date": "2026-07-05",
@@ -11097,11 +11105,11 @@
         },
         {
           "date": "2026-07-19",
-          "value": 27
+          "value": 29
         },
         {
           "date": "2026-07-26",
-          "value": 27
+          "value": 29
         },
         {
           "date": "2026-08-02",
@@ -11109,11 +11117,11 @@
         },
         {
           "date": "2026-08-09",
-          "value": 28
+          "value": 29
         },
         {
           "date": "2026-08-16",
-          "value": 30
+          "value": 29
         },
         {
           "date": "2026-08-23",
@@ -11129,7 +11137,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 32
+          "value": 31
         },
         {
           "date": "2026-09-20",
@@ -11141,7 +11149,7 @@
         },
         {
           "date": "2026-10-04",
-          "value": 33
+          "value": 34
         },
         {
           "date": "2026-10-11",
@@ -11153,15 +11161,15 @@
         },
         {
           "date": "2026-10-25",
-          "value": 33
+          "value": 32
         },
         {
           "date": "2026-11-01",
-          "value": 34
+          "value": 35
         },
         {
           "date": "2026-11-08",
-          "value": 37
+          "value": 36
         },
         {
           "date": "2026-11-15",
@@ -11169,7 +11177,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 55
+          "value": 53
         },
         {
           "date": "2026-11-29",
@@ -11177,7 +11185,7 @@
         },
         {
           "date": "2026-12-06",
-          "value": 39
+          "value": 40
         },
         {
           "date": "2026-12-13",
@@ -11185,26 +11193,26 @@
         },
         {
           "date": "2026-12-20",
-          "value": 41
+          "value": 40
         }
       ],
       "summary": {
-        "latest": 41,
+        "latest": 40,
         "avg": 34.9,
-        "change_pct": -1.8
+        "change_pct": -0.6
       },
       "rising_queries": [
-        {
-          "query": "zara larson",
-          "value": 350
-        },
         {
           "query": "zara larsson lush life",
           "value": 350
         },
         {
+          "query": "zara larson",
+          "value": 350
+        },
+        {
           "query": "zara larsson boyfriend",
-          "value": 300
+          "value": 350
         },
         {
           "query": "zara larsson midnight sun",
@@ -11212,7 +11220,7 @@
         },
         {
           "query": "zara larsson age",
-          "value": 300
+          "value": 250
         }
       ]
     },
@@ -11262,11 +11270,11 @@
         },
         {
           "date": "2026-03-01",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-03-08",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-03-15",
@@ -11278,7 +11286,7 @@
         },
         {
           "date": "2026-03-29",
-          "value": 23
+          "value": 22
         },
         {
           "date": "2026-04-05",
@@ -11286,11 +11294,11 @@
         },
         {
           "date": "2026-04-12",
-          "value": 30
+          "value": 29
         },
         {
           "date": "2026-04-19",
-          "value": 27
+          "value": 26
         },
         {
           "date": "2026-04-26",
@@ -11298,7 +11306,7 @@
         },
         {
           "date": "2026-05-03",
-          "value": 32
+          "value": 35
         },
         {
           "date": "2026-05-10",
@@ -11314,7 +11322,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2026-06-07",
@@ -11346,7 +11354,7 @@
         },
         {
           "date": "2026-07-26",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-08-02",
@@ -11366,7 +11374,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 12
+          "value": 11
         },
         {
           "date": "2026-09-06",
@@ -11382,7 +11390,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 11
+          "value": 12
         },
         {
           "date": "2026-10-04",
@@ -11410,11 +11418,11 @@
         },
         {
           "date": "2026-11-15",
-          "value": 12
+          "value": 11
         },
         {
           "date": "2026-11-22",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2026-11-29",
@@ -11430,34 +11438,34 @@
         },
         {
           "date": "2026-12-20",
-          "value": 12
+          "value": 11
         }
       ],
       "summary": {
-        "latest": 12,
+        "latest": 11,
         "avg": 13.2,
-        "change_pct": -2.0
+        "change_pct": 0.0
       },
       "rising_queries": [
         {
           "query": "h&m mini skirt",
-          "value": 900
+          "value": 1050
         },
         {
           "query": "h&m move",
-          "value": 350
-        },
-        {
-          "query": "gap",
-          "value": 170
+          "value": 400
         },
         {
           "query": "h&m jeans",
-          "value": 130
+          "value": 120
         },
         {
           "query": "h&m men",
-          "value": 110
+          "value": 120
+        },
+        {
+          "query": "h&m kids",
+          "value": 100
         }
       ]
     },
@@ -11507,11 +11515,11 @@
         },
         {
           "date": "2026-03-01",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-03-08",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-03-15",
@@ -11535,7 +11543,7 @@
         },
         {
           "date": "2026-04-19",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-04-26",
@@ -11547,7 +11555,7 @@
         },
         {
           "date": "2026-05-10",
-          "value": 19
+          "value": 18
         },
         {
           "date": "2026-05-17",
@@ -11555,7 +11563,7 @@
         },
         {
           "date": "2026-05-24",
-          "value": 14
+          "value": 13
         },
         {
           "date": "2026-05-31",
@@ -11579,7 +11587,7 @@
         },
         {
           "date": "2026-07-05",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-07-12",
@@ -11595,7 +11603,7 @@
         },
         {
           "date": "2026-08-02",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-08-09",
@@ -11635,11 +11643,11 @@
         },
         {
           "date": "2026-10-11",
-          "value": 11
+          "value": 10
         },
         {
           "date": "2026-10-18",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-10-25",
@@ -11651,7 +11659,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-11-15",
@@ -11659,7 +11667,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 17
+          "value": 16
         },
         {
           "date": "2026-11-29",
@@ -11667,7 +11675,7 @@
         },
         {
           "date": "2026-12-06",
-          "value": 11
+          "value": 12
         },
         {
           "date": "2026-12-13",
@@ -11675,18 +11683,18 @@
         },
         {
           "date": "2026-12-20",
-          "value": 15
+          "value": 13
         }
       ],
       "summary": {
-        "latest": 15,
-        "avg": 11.2,
-        "change_pct": -3.7
+        "latest": 13,
+        "avg": 11.0,
+        "change_pct": -1.9
       },
       "rising_queries": [
         {
           "query": "uniqlo multi pocket backpack",
-          "value": 2750
+          "value": 2500
         },
         {
           "query": "uniqlo backpack",
@@ -11698,11 +11706,11 @@
         },
         {
           "query": "uniqlo sweat pullover hoodie",
-          "value": 350
+          "value": 400
         },
         {
-          "query": "quince",
-          "value": 250
+          "query": "uniqlo crossbody bag",
+          "value": 300
         }
       ]
     },
@@ -11728,7 +11736,7 @@
         },
         {
           "date": "2026-01-18",
-          "value": 21
+          "value": 22
         },
         {
           "date": "2026-01-25",
@@ -11736,11 +11744,11 @@
         },
         {
           "date": "2026-02-01",
-          "value": 22
+          "value": 21
         },
         {
           "date": "2026-02-08",
-          "value": 22
+          "value": 20
         },
         {
           "date": "2026-02-15",
@@ -11748,7 +11756,7 @@
         },
         {
           "date": "2026-02-22",
-          "value": 25
+          "value": 23
         },
         {
           "date": "2026-03-01",
@@ -11760,7 +11768,7 @@
         },
         {
           "date": "2026-03-15",
-          "value": 25
+          "value": 23
         },
         {
           "date": "2026-03-22",
@@ -11768,11 +11776,11 @@
         },
         {
           "date": "2026-03-29",
-          "value": 23
+          "value": 24
         },
         {
           "date": "2026-04-05",
-          "value": 26
+          "value": 24
         },
         {
           "date": "2026-04-12",
@@ -11804,7 +11812,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 27
+          "value": 26
         },
         {
           "date": "2026-06-07",
@@ -11820,11 +11828,11 @@
         },
         {
           "date": "2026-06-28",
-          "value": 23
+          "value": 24
         },
         {
           "date": "2026-07-05",
-          "value": 23
+          "value": 22
         },
         {
           "date": "2026-07-12",
@@ -11840,11 +11848,11 @@
         },
         {
           "date": "2026-08-02",
-          "value": 23
+          "value": 24
         },
         {
           "date": "2026-08-09",
-          "value": 22
+          "value": 23
         },
         {
           "date": "2026-08-16",
@@ -11852,23 +11860,23 @@
         },
         {
           "date": "2026-08-23",
-          "value": 24
-        },
-        {
-          "date": "2026-08-30",
-          "value": 24
-        },
-        {
-          "date": "2026-09-06",
-          "value": 24
-        },
-        {
-          "date": "2026-09-13",
           "value": 23
         },
         {
+          "date": "2026-08-30",
+          "value": 25
+        },
+        {
+          "date": "2026-09-06",
+          "value": 23
+        },
+        {
+          "date": "2026-09-13",
+          "value": 24
+        },
+        {
           "date": "2026-09-20",
-          "value": 22
+          "value": 23
         },
         {
           "date": "2026-09-27",
@@ -11896,7 +11904,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 21
+          "value": 22
         },
         {
           "date": "2026-11-15",
@@ -11904,11 +11912,11 @@
         },
         {
           "date": "2026-11-22",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-11-29",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-12-06",
@@ -11926,28 +11934,28 @@
       "summary": {
         "latest": 14,
         "avg": 22.4,
-        "change_pct": -16.0
+        "change_pct": -16.9
       },
       "rising_queries": [
         {
-          "query": "nordvpn deal",
-          "value": 9400
+          "query": "shein referral",
+          "value": 1300
         },
         {
-          "query": "nord vpn discount code",
-          "value": 6450
+          "query": "shein official",
+          "value": 400
         },
         {
-          "query": "hostinger ai builder",
-          "value": 4450
+          "query": "shein promo code",
+          "value": 400
         },
         {
-          "query": "nordvpn.com",
-          "value": 4000
+          "query": "shein promo",
+          "value": 350
         },
         {
-          "query": "hostinger hosting",
-          "value": 3600
+          "query": "shein discount code",
+          "value": 250
         }
       ]
     },
@@ -11957,7 +11965,7 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 18
+          "value": 19
         },
         {
           "date": "2025-12-28",
@@ -11977,11 +11985,11 @@
         },
         {
           "date": "2026-01-25",
-          "value": 17
+          "value": 18
         },
         {
           "date": "2026-02-01",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-02-08",
@@ -11989,7 +11997,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 18
+          "value": 19
         },
         {
           "date": "2026-02-22",
@@ -12001,11 +12009,11 @@
         },
         {
           "date": "2026-03-08",
-          "value": 18
+          "value": 19
         },
         {
           "date": "2026-03-15",
-          "value": 19
+          "value": 18
         },
         {
           "date": "2026-03-22",
@@ -12033,19 +12041,19 @@
         },
         {
           "date": "2026-05-03",
-          "value": 25
-        },
-        {
-          "date": "2026-05-10",
           "value": 24
         },
         {
+          "date": "2026-05-10",
+          "value": 23
+        },
+        {
           "date": "2026-05-17",
-          "value": 25
+          "value": 26
         },
         {
           "date": "2026-05-24",
-          "value": 25
+          "value": 24
         },
         {
           "date": "2026-05-31",
@@ -12053,15 +12061,15 @@
         },
         {
           "date": "2026-06-07",
-          "value": 25
+          "value": 24
         },
         {
           "date": "2026-06-14",
-          "value": 23
+          "value": 24
         },
         {
           "date": "2026-06-21",
-          "value": 24
+          "value": 25
         },
         {
           "date": "2026-06-28",
@@ -12069,15 +12077,15 @@
         },
         {
           "date": "2026-07-05",
-          "value": 21
-        },
-        {
-          "date": "2026-07-12",
           "value": 20
         },
         {
+          "date": "2026-07-12",
+          "value": 19
+        },
+        {
           "date": "2026-07-19",
-          "value": 18
+          "value": 19
         },
         {
           "date": "2026-07-26",
@@ -12097,11 +12105,11 @@
         },
         {
           "date": "2026-08-23",
-          "value": 18
+          "value": 19
         },
         {
           "date": "2026-08-30",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-09-06",
@@ -12113,19 +12121,19 @@
         },
         {
           "date": "2026-09-20",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-09-27",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-10-04",
-          "value": 17
+          "value": 18
         },
         {
           "date": "2026-10-11",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-10-18",
@@ -12137,11 +12145,11 @@
         },
         {
           "date": "2026-11-01",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-11-08",
-          "value": 19
+          "value": 18
         },
         {
           "date": "2026-11-15",
@@ -12153,11 +12161,11 @@
         },
         {
           "date": "2026-11-29",
-          "value": 19
+          "value": 20
         },
         {
           "date": "2026-12-06",
-          "value": 19
+          "value": 18
         },
         {
           "date": "2026-12-13",
@@ -12165,18 +12173,18 @@
         },
         {
           "date": "2026-12-20",
-          "value": 18
+          "value": 19
         }
       ],
       "summary": {
-        "latest": 18,
-        "avg": 19.9,
-        "change_pct": -5.1
+        "latest": 19,
+        "avg": 19.8,
+        "change_pct": -1.3
       },
       "rising_queries": [
         {
           "query": "mango mai tai bath and body works",
-          "value": 1200
+          "value": 1150
         },
         {
           "query": "mango sticky rice near me",
@@ -12184,15 +12192,15 @@
         },
         {
           "query": "oris mango",
-          "value": 300
+          "value": 250
         },
         {
           "query": "mango srbija",
-          "value": 110
+          "value": 130
         },
         {
-          "query": "mango home",
-          "value": 100
+          "query": "mango sticky rice",
+          "value": 110
         }
       ]
     },
@@ -12420,12 +12428,20 @@
       },
       "rising_queries": [
         {
+          "query": "dickies pull & bear",
+          "value": 550
+        },
+        {
           "query": "pull & bear near me",
-          "value": 140
+          "value": 160
         },
         {
           "query": "pull & bear discount code",
           "value": 60
+        },
+        {
+          "query": "code promo pull & bear",
+          "value": 50
         }
       ]
     },
@@ -12443,7 +12459,7 @@
         },
         {
           "date": "2026-01-04",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-01-11",
@@ -12535,7 +12551,7 @@
         },
         {
           "date": "2026-06-14",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-06-21",
@@ -12595,7 +12611,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-10-04",
@@ -12635,7 +12651,7 @@
         },
         {
           "date": "2026-12-06",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-12-13",
@@ -12649,12 +12665,12 @@
       "summary": {
         "latest": 6,
         "avg": 4.9,
-        "change_pct": 0.0
+        "change_pct": 4.3
       },
       "rising_queries": [
         {
           "query": "bershka spiderman",
-          "value": 3050
+          "value": 2900
         },
         {
           "query": "bershka brasil",
@@ -12662,15 +12678,15 @@
         },
         {
           "query": "gina tricot",
-          "value": 110
-        },
-        {
-          "query": "bershka trenchcoat",
           "value": 100
         },
         {
+          "query": "bershka trenchcoat",
+          "value": 90
+        },
+        {
           "query": "bershka near me",
-          "value": 80
+          "value": 70
         }
       ]
     },
@@ -12708,7 +12724,7 @@
         },
         {
           "date": "2026-02-08",
-          "value": 4
+          "value": 3
         },
         {
           "date": "2026-02-15",
@@ -12768,7 +12784,7 @@
         },
         {
           "date": "2026-05-24",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-05-31",
@@ -12820,7 +12836,7 @@
         },
         {
           "date": "2026-08-23",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-08-30",
@@ -12828,7 +12844,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 4
+          "value": 3
         },
         {
           "date": "2026-09-13",
@@ -12899,19 +12915,15 @@
       "rising_queries": [
         {
           "query": "one dilemma x stradivarius",
-          "value": 11150
+          "value": 11100
         },
         {
-          "query": "d91 stradivarius",
-          "value": 90
+          "query": "stradivarius d91",
+          "value": 80
         },
         {
-          "query": "gina tricot",
-          "value": 60
-        },
-        {
-          "query": "scuffers",
-          "value": 50
+          "query": "stradivarius discount code",
+          "value": 40
         }
       ]
     },
@@ -12929,7 +12941,7 @@
         },
         {
           "date": "2026-01-04",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-01-11",
@@ -13113,7 +13125,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-11-29",
@@ -13135,12 +13147,12 @@
       "summary": {
         "latest": 2,
         "avg": 2.1,
-        "change_pct": -11.1
+        "change_pct": -20.0
       },
       "rising_queries": [
         {
           "query": "massimo dutti oslo",
-          "value": 300
+          "value": 250
         },
         {
           "query": "massimo dutti københavn",
@@ -13148,7 +13160,7 @@
         },
         {
           "query": "massimo dutti ballet flats",
-          "value": 130
+          "value": 110
         },
         {
           "query": "massimo dutti near me",
@@ -13210,7 +13222,7 @@
         },
         {
           "date": "2026-03-08",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-03-15",
@@ -13242,7 +13254,7 @@
         },
         {
           "date": "2026-05-03",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-05-10",
@@ -13258,7 +13270,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-06-07",
@@ -13322,7 +13334,7 @@
         },
         {
           "date": "2026-09-20",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-09-27",
@@ -13374,26 +13386,22 @@
         },
         {
           "date": "2026-12-20",
-          "value": 9
+          "value": 8
         }
       ],
       "summary": {
-        "latest": 9,
-        "avg": 8.2,
-        "change_pct": -2.7
+        "latest": 8,
+        "avg": 8.3,
+        "change_pct": -5.4
       },
       "rising_queries": [
         {
           "query": "cos trullo bag",
-          "value": 10150
-        },
-        {
-          "query": "carnaby street",
-          "value": 3850
+          "value": 10100
         },
         {
           "query": "pablo hernández de cos",
-          "value": 700
+          "value": 750
         },
         {
           "query": "hernandez de cos",
@@ -13401,7 +13409,11 @@
         },
         {
           "query": "cos henley",
-          "value": 200
+          "value": 190
+        },
+        {
+          "query": "cos lettuce",
+          "value": 80
         }
       ]
     },
@@ -13419,7 +13431,7 @@
         },
         {
           "date": "2026-01-04",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-01-11",
@@ -13443,7 +13455,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-02-22",
@@ -13455,7 +13467,7 @@
         },
         {
           "date": "2026-03-08",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-03-15",
@@ -13463,7 +13475,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-03-29",
@@ -13479,7 +13491,7 @@
         },
         {
           "date": "2026-04-19",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-04-26",
@@ -13535,7 +13547,7 @@
         },
         {
           "date": "2026-07-26",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-08-02",
@@ -13563,7 +13575,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 7
+          "value": 6
         },
         {
           "date": "2026-09-20",
@@ -13595,7 +13607,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-11-15",
@@ -13624,8 +13636,8 @@
       ],
       "summary": {
         "latest": 9,
-        "avg": 6.4,
-        "change_pct": 9.1
+        "avg": 6.5,
+        "change_pct": 5.9
       },
       "rising_queries": [
         {
@@ -13638,14 +13650,14 @@
         },
         {
           "query": "primark dubai",
-          "value": 110
-        },
-        {
-          "query": "primark delivery",
-          "value": 90
+          "value": 120
         },
         {
           "query": "primark annecy",
+          "value": 80
+        },
+        {
+          "query": "primark kuwait",
           "value": 80
         }
       ]
@@ -13716,7 +13728,7 @@
         },
         {
           "date": "2026-04-05",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-04-12",
@@ -13875,23 +13887,23 @@
       "rising_queries": [
         {
           "query": "boohoo chiffon feather hem shift dress",
-          "value": 700
+          "value": 800
+        },
+        {
+          "query": "boohoo voucher code",
+          "value": 300
         },
         {
           "query": "boohoo kids",
-          "value": 250
+          "value": 200
         },
         {
           "query": "boohoo codes",
-          "value": 160
+          "value": 130
         },
         {
           "query": "boohoo plus",
           "value": 130
-        },
-        {
-          "query": "boohoo discount code uk",
-          "value": 90
         }
       ]
     },
@@ -13957,7 +13969,7 @@
         },
         {
           "date": "2026-03-29",
-          "value": 7
+          "value": 6
         },
         {
           "date": "2026-04-05",
@@ -13965,7 +13977,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-04-19",
@@ -13985,7 +13997,7 @@
         },
         {
           "date": "2026-05-17",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-05-24",
@@ -14013,7 +14025,7 @@
         },
         {
           "date": "2026-07-05",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-07-12",
@@ -14033,7 +14045,7 @@
         },
         {
           "date": "2026-08-09",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-08-16",
@@ -14061,7 +14073,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-10-04",
@@ -14119,24 +14131,24 @@
       },
       "rising_queries": [
         {
-          "query": "etsy login",
-          "value": 17650
+          "query": "asos adventskalender 2026",
+          "value": 5000
         },
         {
-          "query": "asos hacked",
-          "value": 6200
+          "query": "asos advent calendar 2026",
+          "value": 2450
         },
         {
-          "query": "asos combat trousers",
-          "value": 2550
+          "query": "asos voucher code",
+          "value": 750
         },
         {
-          "query": "asos promotion",
-          "value": 2000
+          "query": "asos voucher",
+          "value": 450
         },
         {
-          "query": "asos coupon",
-          "value": 1500
+          "query": "asos discount codes",
+          "value": 400
         }
       ]
     },
@@ -14368,19 +14380,19 @@
           "value": 400
         },
         {
-          "query": "prettylittlething voucher code",
-          "value": 350
-        },
-        {
           "query": "prettylittlething shorts",
           "value": 300
         },
         {
-          "query": "prettylittlething ie",
-          "value": 250
+          "query": "prettylittlething voucher code",
+          "value": 300
         },
         {
-          "query": "prettylittlething petite",
+          "query": "prettylittlething ie",
+          "value": 300
+        },
+        {
+          "query": "prettylittlething student discount code",
           "value": 250
         }
       ]
@@ -14451,7 +14463,7 @@
         },
         {
           "date": "2026-04-05",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-04-12",
@@ -14604,17 +14616,17 @@
       ],
       "summary": {
         "latest": 0,
-        "avg": 0.0,
+        "avg": 0.1,
         "change_pct": 0
       },
       "rising_queries": [
         {
           "query": "kendall jenner forever 21",
-          "value": 1900
+          "value": 1450
         },
         {
           "query": "forever 21 wholesale",
-          "value": 1650
+          "value": 1350
         },
         {
           "query": "forever 21 dresses black",
@@ -14636,7 +14648,7 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2025-12-28",
@@ -14676,7 +14688,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-03-08",
@@ -14684,7 +14696,7 @@
         },
         {
           "date": "2026-03-15",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-03-22",
@@ -14692,7 +14704,7 @@
         },
         {
           "date": "2026-03-29",
-          "value": 17
+          "value": 18
         },
         {
           "date": "2026-04-05",
@@ -14700,7 +14712,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-04-19",
@@ -14716,7 +14728,7 @@
         },
         {
           "date": "2026-05-10",
-          "value": 22
+          "value": 21
         },
         {
           "date": "2026-05-17",
@@ -14724,7 +14736,7 @@
         },
         {
           "date": "2026-05-24",
-          "value": 11
+          "value": 10
         },
         {
           "date": "2026-05-31",
@@ -14780,7 +14792,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-09-06",
@@ -14849,29 +14861,29 @@
       ],
       "summary": {
         "latest": 5,
-        "avg": 7.4,
+        "avg": 7.2,
         "change_pct": -4.8
       },
       "rising_queries": [
         {
           "query": "dakota johnson calvin klein",
-          "value": 11600
-        },
-        {
-          "query": "jfk jr",
-          "value": 10000
+          "value": 9450
         },
         {
           "query": "dakota johnson calvin klein ad",
-          "value": 8850
+          "value": 9100
         },
         {
-          "query": "daryl hannah",
-          "value": 7300
+          "query": "sadie sink calvin klein",
+          "value": 6500
         },
         {
-          "query": "jackie kennedy",
-          "value": 6400
+          "query": "calvin klein laptop bag",
+          "value": 4150
+        },
+        {
+          "query": "calvin klein wallet",
+          "value": 800
         }
       ]
     },
@@ -14925,7 +14937,7 @@
         },
         {
           "date": "2026-03-08",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-03-15",
@@ -14977,7 +14989,7 @@
         },
         {
           "date": "2026-06-07",
-          "value": 4
+          "value": 3
         },
         {
           "date": "2026-06-14",
@@ -15005,7 +15017,7 @@
         },
         {
           "date": "2026-07-26",
-          "value": 4
+          "value": 3
         },
         {
           "date": "2026-08-02",
@@ -15013,7 +15025,7 @@
         },
         {
           "date": "2026-08-09",
-          "value": 4
+          "value": 3
         },
         {
           "date": "2026-08-16",
@@ -15037,7 +15049,7 @@
         },
         {
           "date": "2026-09-20",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-09-27",
@@ -15089,13 +15101,13 @@
         },
         {
           "date": "2026-12-20",
-          "value": 5
+          "value": 4
         }
       ],
       "summary": {
-        "latest": 5,
+        "latest": 4,
         "avg": 3.7,
-        "change_pct": 11.8
+        "change_pct": 5.9
       },
       "rising_queries": [
         {
@@ -15104,15 +15116,15 @@
         },
         {
           "query": "tommy hilfiger store near me",
-          "value": 400
+          "value": 500
         },
         {
           "query": "tommy hilfiger near me",
-          "value": 130
+          "value": 140
         },
         {
           "query": "tommy hilfiger sunglasses",
-          "value": 120
+          "value": 130
         },
         {
           "query": "tommy hilfiger backpack",
@@ -15142,7 +15154,7 @@
         },
         {
           "date": "2026-01-18",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-01-25",
@@ -15158,7 +15170,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-02-22",
@@ -15166,7 +15178,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 7
+          "value": 6
         },
         {
           "date": "2026-03-08",
@@ -15190,7 +15202,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-04-19",
@@ -15214,7 +15226,7 @@
         },
         {
           "date": "2026-05-24",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-05-31",
@@ -15246,7 +15258,7 @@
         },
         {
           "date": "2026-07-19",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-07-26",
@@ -15274,7 +15286,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-09-13",
@@ -15302,11 +15314,11 @@
         },
         {
           "date": "2026-10-25",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-11-01",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-11-08",
@@ -15326,7 +15338,7 @@
         },
         {
           "date": "2026-12-06",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-12-13",
@@ -15334,18 +15346,18 @@
         },
         {
           "date": "2026-12-20",
-          "value": 11
+          "value": 10
         }
       ],
       "summary": {
-        "latest": 11,
+        "latest": 10,
         "avg": 8.6,
-        "change_pct": 10.5
+        "change_pct": 7.7
       },
       "rising_queries": [
         {
           "query": "ralph lauren backpack",
-          "value": 300
+          "value": 350
         },
         {
           "query": "ralph lauren blazer",
@@ -15353,15 +15365,15 @@
         },
         {
           "query": "ralph lauren wallet",
-          "value": 250
+          "value": 300
         },
         {
           "query": "ralph lauren home",
-          "value": 190
+          "value": 250
         },
         {
           "query": "louis vuitton",
-          "value": 150
+          "value": 160
         }
       ]
     },
@@ -15403,7 +15415,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-02-22",
@@ -15447,7 +15459,7 @@
         },
         {
           "date": "2026-05-03",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-05-10",
@@ -15527,7 +15539,7 @@
         },
         {
           "date": "2026-09-20",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-09-27",
@@ -15593,20 +15605,20 @@
           "value": 250
         },
         {
+          "query": "lacoste watch",
+          "value": 70
+        },
+        {
           "query": "lacoste tennis shoes",
           "value": 60
         },
         {
-          "query": "lacoste usa",
-          "value": 60
-        },
-        {
-          "query": "lacoste watch",
-          "value": 60
-        },
-        {
           "query": "lacoste australia",
-          "value": 60
+          "value": 50
+        },
+        {
+          "query": "lacoste sale",
+          "value": 50
         }
       ]
     },
@@ -15804,7 +15816,7 @@
         },
         {
           "date": "2026-11-15",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-11-22",
@@ -15829,29 +15841,29 @@
       ],
       "summary": {
         "latest": 3,
-        "avg": 2.6,
-        "change_pct": 20.0
+        "avg": 2.5,
+        "change_pct": 33.3
       },
       "rising_queries": [
         {
           "query": "hugo boss coupon code",
-          "value": 5450
+          "value": 5000
         },
         {
           "query": "hugo boss promo code",
-          "value": 2150
+          "value": 2300
         },
         {
           "query": "hugo boss discount",
-          "value": 1100
+          "value": 1050
         },
         {
           "query": "hugo boss website",
-          "value": 750
+          "value": 800
         },
         {
           "query": "hugo boss official",
-          "value": 700
+          "value": 600
         }
       ]
     },
@@ -15885,7 +15897,7 @@
         },
         {
           "date": "2026-02-01",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-02-08",
@@ -15905,7 +15917,7 @@
         },
         {
           "date": "2026-03-08",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-03-15",
@@ -15913,7 +15925,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-03-29",
@@ -16013,7 +16025,7 @@
         },
         {
           "date": "2026-09-13",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-09-20",
@@ -16065,7 +16077,7 @@
         },
         {
           "date": "2026-12-13",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-12-20",
@@ -16075,28 +16087,28 @@
       "summary": {
         "latest": 7,
         "avg": 5.6,
-        "change_pct": 8.7
+        "change_pct": 13.0
       },
       "rising_queries": [
         {
-          "query": "armani stronger with you powerfully",
-          "value": 14100
+          "query": "armani powerfully",
+          "value": 16250
         },
         {
-          "query": "giorgio armani i will",
-          "value": 6200
+          "query": "armani stronger with you powerfully",
+          "value": 15650
+        },
+        {
+          "query": "i will giorgio armani",
+          "value": 6750
         },
         {
           "query": "armani power of you",
           "value": 6150
         },
         {
-          "query": "i will armani",
-          "value": 4400
-        },
-        {
-          "query": "armani acqua highlighter",
-          "value": 1000
+          "query": "power of you armani",
+          "value": 5850
         }
       ]
     },
@@ -16118,7 +16130,7 @@
         },
         {
           "date": "2026-01-11",
-          "value": 25
+          "value": 27
         },
         {
           "date": "2026-01-18",
@@ -16142,7 +16154,7 @@
         },
         {
           "date": "2026-02-22",
-          "value": 26
+          "value": 27
         },
         {
           "date": "2026-03-01",
@@ -16150,7 +16162,7 @@
         },
         {
           "date": "2026-03-08",
-          "value": 36
+          "value": 38
         },
         {
           "date": "2026-03-15",
@@ -16162,15 +16174,15 @@
         },
         {
           "date": "2026-03-29",
-          "value": 39
+          "value": 40
         },
         {
           "date": "2026-04-05",
-          "value": 42
+          "value": 38
         },
         {
           "date": "2026-04-12",
-          "value": 35
+          "value": 34
         },
         {
           "date": "2026-04-19",
@@ -16182,19 +16194,19 @@
         },
         {
           "date": "2026-05-03",
-          "value": 29
+          "value": 28
         },
         {
           "date": "2026-05-10",
-          "value": 32
+          "value": 31
         },
         {
           "date": "2026-05-17",
-          "value": 30
+          "value": 31
         },
         {
           "date": "2026-05-24",
-          "value": 30
+          "value": 31
         },
         {
           "date": "2026-05-31",
@@ -16206,7 +16218,7 @@
         },
         {
           "date": "2026-06-14",
-          "value": 28
+          "value": 29
         },
         {
           "date": "2026-06-21",
@@ -16218,7 +16230,7 @@
         },
         {
           "date": "2026-07-05",
-          "value": 26
+          "value": 27
         },
         {
           "date": "2026-07-12",
@@ -16230,15 +16242,15 @@
         },
         {
           "date": "2026-07-26",
-          "value": 28
+          "value": 27
         },
         {
           "date": "2026-08-02",
-          "value": 26
+          "value": 25
         },
         {
           "date": "2026-08-09",
-          "value": 26
+          "value": 27
         },
         {
           "date": "2026-08-16",
@@ -16250,19 +16262,19 @@
         },
         {
           "date": "2026-08-30",
-          "value": 29
-        },
-        {
-          "date": "2026-09-06",
           "value": 28
         },
         {
+          "date": "2026-09-06",
+          "value": 27
+        },
+        {
           "date": "2026-09-13",
-          "value": 32
+          "value": 31
         },
         {
           "date": "2026-09-20",
-          "value": 32
+          "value": 33
         },
         {
           "date": "2026-09-27",
@@ -16270,7 +16282,7 @@
         },
         {
           "date": "2026-10-04",
-          "value": 28
+          "value": 29
         },
         {
           "date": "2026-10-11",
@@ -16282,7 +16294,7 @@
         },
         {
           "date": "2026-10-25",
-          "value": 25
+          "value": 24
         },
         {
           "date": "2026-11-01",
@@ -16290,19 +16302,19 @@
         },
         {
           "date": "2026-11-08",
-          "value": 24
+          "value": 23
         },
         {
           "date": "2026-11-15",
-          "value": 23
-        },
-        {
-          "date": "2026-11-22",
           "value": 22
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-11-22",
           "value": 23
+        },
+        {
+          "date": "2026-11-29",
+          "value": 24
         },
         {
           "date": "2026-12-06",
@@ -16310,38 +16322,38 @@
         },
         {
           "date": "2026-12-13",
-          "value": 23
+          "value": 24
         },
         {
           "date": "2026-12-20",
-          "value": 21
+          "value": 23
         }
       ],
       "summary": {
-        "latest": 21,
-        "avg": 28.2,
-        "change_pct": -3.2
+        "latest": 23,
+        "avg": 28.3,
+        "change_pct": 2.2
       },
       "rising_queries": [
+        {
+          "query": "petrol diesel price hike",
+          "value": 3350
+        },
+        {
+          "query": "petrol and diesel recoveries august",
+          "value": 1250
+        },
         {
           "query": "budi diesel",
           "value": 1150
         },
         {
-          "query": "docs diesel",
-          "value": 400
+          "query": "diesel petrol prices pakistan",
+          "value": 900
         },
         {
-          "query": "xxx vin diesel soundtrack",
-          "value": 350
-        },
-        {
-          "query": "diesel price in pakistan today",
-          "value": 350
-        },
-        {
-          "query": "benzine en diesel",
-          "value": 350
+          "query": "south africa diesel price drop",
+          "value": 850
         }
       ]
     },
@@ -16403,7 +16415,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-03-29",
@@ -16415,7 +16427,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 18
+          "value": 19
         },
         {
           "date": "2026-04-19",
@@ -16427,11 +16439,11 @@
         },
         {
           "date": "2026-05-03",
-          "value": 21
+          "value": 22
         },
         {
           "date": "2026-05-10",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-05-17",
@@ -16479,7 +16491,7 @@
         },
         {
           "date": "2026-08-02",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-08-09",
@@ -16569,12 +16581,16 @@
       },
       "rising_queries": [
         {
+          "query": "levi's women's 501 original fit jeans",
+          "value": 4200
+        },
+        {
           "query": "levi's women's 501 original shorts",
-          "value": 3500
+          "value": 3150
         },
         {
           "query": "levi's men's 501 original fit jeans",
-          "value": 2850
+          "value": 2950
         },
         {
           "query": "levi's women's 501 jeans",
@@ -16582,11 +16598,7 @@
         },
         {
           "query": "levi's 501 90s women's jeans",
-          "value": 1850
-        },
-        {
-          "query": "levi's 501 shrink-to-fit",
-          "value": 1350
+          "value": 1500
         }
       ]
     },
@@ -16636,7 +16648,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-03-08",
@@ -16664,7 +16676,7 @@
         },
         {
           "date": "2026-04-19",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-04-26",
@@ -16688,7 +16700,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-06-07",
@@ -16704,7 +16716,7 @@
         },
         {
           "date": "2026-06-28",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-07-05",
@@ -16712,7 +16724,7 @@
         },
         {
           "date": "2026-07-12",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-07-19",
@@ -16744,7 +16756,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-09-13",
@@ -16780,7 +16792,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-11-15",
@@ -16788,7 +16800,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 11
+          "value": 10
         },
         {
           "date": "2026-11-29",
@@ -16800,7 +16812,7 @@
         },
         {
           "date": "2026-12-13",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-12-20",
@@ -16810,28 +16822,28 @@
       "summary": {
         "latest": 10,
         "avg": 8.6,
-        "change_pct": 11.1
+        "change_pct": 13.9
       },
       "rising_queries": [
         {
+          "query": "krillion",
+          "value": 19850
+        },
+        {
+          "query": "songspot",
+          "value": 7400
+        },
+        {
           "query": "honey guess who's the real boss",
-          "value": 5500
+          "value": 5450
         },
         {
           "query": "guess the song in 0.1 seconds",
-          "value": 1950
+          "value": 1800
         },
         {
           "query": "i guess bro",
-          "value": 600
-        },
-        {
-          "query": "i guess bro meme",
-          "value": 400
-        },
-        {
-          "query": "guess the song in 1 second",
-          "value": 350
+          "value": 550
         }
       ]
     },
@@ -17085,7 +17097,7 @@
         },
         {
           "date": "2026-01-25",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-02-01",
@@ -17249,7 +17261,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-11-15",
@@ -17279,7 +17291,7 @@
       "summary": {
         "latest": 1,
         "avg": 0.9,
-        "change_pct": 100.0
+        "change_pct": 33.3
       },
       "rising_queries": [
         {
@@ -17288,19 +17300,19 @@
         },
         {
           "query": "ted baker watch",
-          "value": 120
+          "value": 130
         },
         {
           "query": "ted baker near me",
-          "value": 100
-        },
-        {
-          "query": "ted baker sunglasses",
-          "value": 100
+          "value": 110
         },
         {
           "query": "ted baker coupon",
-          "value": 90
+          "value": 110
+        },
+        {
+          "query": "ted baker shoes men",
+          "value": 100
         }
       ]
     },
@@ -17402,7 +17414,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-06-07",
@@ -17410,7 +17422,7 @@
         },
         {
           "date": "2026-06-14",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-06-21",
@@ -17434,7 +17446,7 @@
         },
         {
           "date": "2026-07-26",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-08-02",
@@ -17446,7 +17458,7 @@
         },
         {
           "date": "2026-08-16",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-08-23",
@@ -17482,11 +17494,11 @@
         },
         {
           "date": "2026-10-18",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-10-25",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-11-01",
@@ -17529,11 +17541,11 @@
       "rising_queries": [
         {
           "query": "paul smith happy tour",
-          "value": 3650
+          "value": 3500
         },
         {
           "query": "mini cooper paul smith edition",
-          "value": 700
+          "value": 600
         },
         {
           "query": "paul smith suit",
@@ -17544,7 +17556,7 @@
           "value": 350
         },
         {
-          "query": "mini cooper paul smith",
+          "query": "paul smith mini cooper",
           "value": 300
         }
       ]
@@ -17774,23 +17786,23 @@
       "rising_queries": [
         {
           "query": "eddy kenzo 5g",
-          "value": 18650
+          "value": 18750
         },
         {
           "query": "kenzo kies",
-          "value": 16700
+          "value": 10800
         },
         {
           "query": "kenzo la casa de los famosos",
-          "value": 5750
+          "value": 6000
         },
         {
           "query": "kenzo knitwear",
-          "value": 1400
+          "value": 1350
         },
         {
           "query": "kenzo goudmijn vriendin",
-          "value": 1150
+          "value": 1300
         }
       ]
     },
@@ -17820,7 +17832,7 @@
         },
         {
           "date": "2026-01-25",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-02-01",
@@ -17836,7 +17848,7 @@
         },
         {
           "date": "2026-02-22",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-03-01",
@@ -17884,7 +17896,7 @@
         },
         {
           "date": "2026-05-17",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-05-24",
@@ -18008,34 +18020,34 @@
         },
         {
           "date": "2026-12-20",
-          "value": 7
+          "value": 6
         }
       ],
       "summary": {
-        "latest": 7,
+        "latest": 6,
         "avg": 4.0,
-        "change_pct": 21.7
+        "change_pct": 17.4
       },
       "rising_queries": [
         {
           "query": "carhartt men's midweight hooded sweatshirt",
-          "value": 1950
+          "value": 2050
         },
         {
           "query": "carhartt men's flannel lined loose fit firm duck active jacket",
-          "value": 1600
-        },
-        {
-          "query": "carhartt men's storm defender relaxed fit lightweight packable jacket",
-          "value": 1100
+          "value": 1550
         },
         {
           "query": "carhartt men's rain defender paxton heavyweight hooded sweatshirt",
-          "value": 1100
+          "value": 1050
         },
         {
           "query": "carhartt men's washed duck bartlett jacket",
-          "value": 950
+          "value": 1000
+        },
+        {
+          "query": "carhartt men's storm defender relaxed fit lightweight packable jacket",
+          "value": 1000
         }
       ]
     },
@@ -18169,7 +18181,7 @@
         },
         {
           "date": "2026-07-26",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-08-02",
@@ -18193,7 +18205,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-09-13",
@@ -18264,11 +18276,11 @@
       "rising_queries": [
         {
           "query": "just perfect marc jacobs",
-          "value": 3550
+          "value": 3850
         },
         {
           "query": "marc jacobs perfect eau de parfum spray",
-          "value": 1050
+          "value": 1100
         },
         {
           "query": "marc jacobs 72 spring sneaker",
@@ -18276,7 +18288,7 @@
         },
         {
           "query": "daisy marc jacobs eau de toilette spray",
-          "value": 350
+          "value": 400
         },
         {
           "query": "marc jacobs sneakers",
@@ -18290,19 +18302,19 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 27
-        },
-        {
-          "date": "2025-12-28",
           "value": 28
         },
         {
+          "date": "2025-12-28",
+          "value": 27
+        },
+        {
           "date": "2026-01-04",
-          "value": 24
+          "value": 25
         },
         {
           "date": "2026-01-11",
-          "value": 27
+          "value": 28
         },
         {
           "date": "2026-01-18",
@@ -18322,7 +18334,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 28
+          "value": 29
         },
         {
           "date": "2026-02-22",
@@ -18330,7 +18342,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 29
+          "value": 28
         },
         {
           "date": "2026-03-08",
@@ -18342,7 +18354,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-03-29",
@@ -18354,7 +18366,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 19
+          "value": 20
         },
         {
           "date": "2026-04-19",
@@ -18366,15 +18378,15 @@
         },
         {
           "date": "2026-05-03",
-          "value": 25
+          "value": 24
         },
         {
           "date": "2026-05-10",
-          "value": 25
+          "value": 24
         },
         {
           "date": "2026-05-17",
-          "value": 21
+          "value": 20
         },
         {
           "date": "2026-05-24",
@@ -18382,7 +18394,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 21
+          "value": 20
         },
         {
           "date": "2026-06-07",
@@ -18402,15 +18414,15 @@
         },
         {
           "date": "2026-07-05",
-          "value": 17
+          "value": 18
         },
         {
           "date": "2026-07-12",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2026-07-19",
-          "value": 16
+          "value": 18
         },
         {
           "date": "2026-07-26",
@@ -18418,7 +18430,7 @@
         },
         {
           "date": "2026-08-02",
-          "value": 15
+          "value": 14
         },
         {
           "date": "2026-08-09",
@@ -18434,7 +18446,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 18
+          "value": 17
         },
         {
           "date": "2026-09-06",
@@ -18446,7 +18458,7 @@
         },
         {
           "date": "2026-09-20",
-          "value": 19
+          "value": 20
         },
         {
           "date": "2026-09-27",
@@ -18482,7 +18494,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 12
+          "value": 11
         },
         {
           "date": "2026-11-29",
@@ -18504,28 +18516,28 @@
       "summary": {
         "latest": 12,
         "avg": 19.1,
-        "change_pct": 6.2
+        "change_pct": 8.5
       },
       "rising_queries": [
         {
           "query": "is marty supreme based on a true story",
-          "value": 2100
+          "value": 2000
         },
         {
           "query": "marty supreme izle",
-          "value": 1800
-        },
-        {
-          "query": "marty supreme streaming",
-          "value": 1800
-        },
-        {
-          "query": "is marty supreme a true story",
           "value": 1700
         },
         {
-          "query": "marty supreme cinema",
+          "query": "marty supreme streaming",
           "value": 1650
+        },
+        {
+          "query": "is marty supreme a true story",
+          "value": 1500
+        },
+        {
+          "query": "marty supreme true story",
+          "value": 1500
         }
       ]
     },
@@ -18754,23 +18766,23 @@
       "rising_queries": [
         {
           "query": "stüssy junya watanabe man 2026 collaboration",
-          "value": 8000
+          "value": 10550
         },
         {
           "query": "basic stüssy zip hoodie",
-          "value": 200
-        },
-        {
-          "query": "basic stüssy crew",
-          "value": 200
+          "value": 250
         },
         {
           "query": "basic stüssy tee",
           "value": 180
         },
         {
-          "query": "basic stüssy hoodie",
-          "value": 160
+          "query": "basic stüssy ls tee",
+          "value": 180
+        },
+        {
+          "query": "basic stüssy crew",
+          "value": 170
         }
       ]
     },
@@ -18998,23 +19010,23 @@
       },
       "rising_queries": [
         {
+          "query": "a bathing ape watch",
+          "value": 750
+        },
+        {
           "query": "a bathing ape backpack",
           "value": 750
         },
         {
-          "query": "a bathing ape watch",
-          "value": 700
-        },
-        {
           "query": "a bathing ape shark hoodie",
-          "value": 500
+          "value": 450
         },
         {
           "query": "a bathing ape sneakers",
-          "value": 400
+          "value": 350
         },
         {
-          "query": "a bathing ape sweatshirt",
+          "query": "a bathing ape bag",
           "value": 350
         }
       ]
@@ -19025,7 +19037,7 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 41
+          "value": 40
         },
         {
           "date": "2025-12-28",
@@ -19037,19 +19049,19 @@
         },
         {
           "date": "2026-01-11",
-          "value": 22
+          "value": 21
         },
         {
           "date": "2026-01-18",
-          "value": 18
+          "value": 19
         },
         {
           "date": "2026-01-25",
-          "value": 27
+          "value": 26
         },
         {
           "date": "2026-02-01",
-          "value": 21
+          "value": 22
         },
         {
           "date": "2026-02-08",
@@ -19057,7 +19069,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 22
+          "value": 23
         },
         {
           "date": "2026-02-22",
@@ -19069,11 +19081,11 @@
         },
         {
           "date": "2026-03-08",
-          "value": 21
+          "value": 20
         },
         {
           "date": "2026-03-15",
-          "value": 24
+          "value": 23
         },
         {
           "date": "2026-03-22",
@@ -19089,11 +19101,11 @@
         },
         {
           "date": "2026-04-12",
-          "value": 27
+          "value": 28
         },
         {
           "date": "2026-04-19",
-          "value": 32
+          "value": 31
         },
         {
           "date": "2026-04-26",
@@ -19101,7 +19113,7 @@
         },
         {
           "date": "2026-05-03",
-          "value": 25
+          "value": 24
         },
         {
           "date": "2026-05-10",
@@ -19113,7 +19125,7 @@
         },
         {
           "date": "2026-05-24",
-          "value": 46
+          "value": 45
         },
         {
           "date": "2026-05-31",
@@ -19121,7 +19133,7 @@
         },
         {
           "date": "2026-06-07",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-06-14",
@@ -19145,11 +19157,11 @@
         },
         {
           "date": "2026-07-19",
-          "value": 22
+          "value": 23
         },
         {
           "date": "2026-07-26",
-          "value": 21
+          "value": 22
         },
         {
           "date": "2026-08-02",
@@ -19157,11 +19169,11 @@
         },
         {
           "date": "2026-08-09",
-          "value": 21
+          "value": 20
         },
         {
           "date": "2026-08-16",
-          "value": 21
+          "value": 22
         },
         {
           "date": "2026-08-23",
@@ -19169,11 +19181,11 @@
         },
         {
           "date": "2026-08-30",
-          "value": 23
+          "value": 21
         },
         {
           "date": "2026-09-06",
-          "value": 22
+          "value": 23
         },
         {
           "date": "2026-09-13",
@@ -19205,11 +19217,11 @@
         },
         {
           "date": "2026-11-01",
-          "value": 16
+          "value": 17
         },
         {
           "date": "2026-11-08",
-          "value": 24
+          "value": 23
         },
         {
           "date": "2026-11-15",
@@ -19221,7 +19233,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 28
+          "value": 27
         },
         {
           "date": "2026-12-06",
@@ -19229,38 +19241,38 @@
         },
         {
           "date": "2026-12-13",
-          "value": 52
+          "value": 51
         },
         {
           "date": "2026-12-20",
-          "value": 49
+          "value": 42
         }
       ],
       "summary": {
-        "latest": 49,
-        "avg": 24.6,
-        "change_pct": 100.0
+        "latest": 42,
+        "avg": 24.4,
+        "change_pct": 88.0
       },
       "rising_queries": [
         {
           "query": "macclesfield vs crystal palace",
-          "value": 5300
+          "value": 5250
         },
         {
           "query": "zrinjski vs crystal palace",
-          "value": 3600
+          "value": 3400
         },
         {
           "query": "shakhtar donetsk vs palace",
-          "value": 2550
+          "value": 2400
         },
         {
           "query": "beşiktaş crystal palace",
-          "value": 2200
+          "value": 2250
         },
         {
           "query": "crystal palace f.c. vs manchester united f.c. standings",
-          "value": 1750
+          "value": 1800
         }
       ]
     },
@@ -19390,7 +19402,7 @@
         },
         {
           "date": "2026-07-19",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-07-26",
@@ -19398,7 +19410,7 @@
         },
         {
           "date": "2026-08-02",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-08-09",
@@ -19446,7 +19458,7 @@
         },
         {
           "date": "2026-10-25",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-11-01",
@@ -19489,7 +19501,7 @@
       "rising_queries": [
         {
           "query": "fear of god ripped jeans",
-          "value": 850
+          "value": 750
         },
         {
           "query": "fear of god essentials fleece hoodie",
@@ -19504,8 +19516,8 @@
           "value": 180
         },
         {
-          "query": "fear of god green",
-          "value": 110
+          "query": "fear of god essentials shorts",
+          "value": 120
         }
       ]
     },
@@ -19543,7 +19555,7 @@
         },
         {
           "date": "2026-02-08",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-02-15",
@@ -19563,7 +19575,7 @@
         },
         {
           "date": "2026-03-15",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-03-22",
@@ -19595,11 +19607,11 @@
         },
         {
           "date": "2026-05-10",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-05-17",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-05-24",
@@ -19651,11 +19663,11 @@
         },
         {
           "date": "2026-08-16",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-08-23",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-08-30",
@@ -19679,7 +19691,7 @@
         },
         {
           "date": "2026-10-04",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-10-11",
@@ -19734,22 +19746,22 @@
       "rising_queries": [
         {
           "query": "converse chuck taylor throwback",
-          "value": 30150
+          "value": 37300
         },
         {
           "query": "converse throwback",
-          "value": 20550
+          "value": 16650
         },
         {
           "query": "converse chuck taylor all star leather",
-          "value": 1300
+          "value": 1200
         },
         {
           "query": "converse chuck taylor all star high",
           "value": 450
         },
         {
-          "query": "converse chuck taylor all star",
+          "query": "converse all star chuck taylor",
           "value": 300
         }
       ]
@@ -19840,11 +19852,11 @@
         },
         {
           "date": "2026-05-10",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-05-17",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-05-24",
@@ -19856,7 +19868,7 @@
         },
         {
           "date": "2026-06-07",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-06-14",
@@ -19908,7 +19920,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-09-13",
@@ -19920,7 +19932,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-10-04",
@@ -19960,7 +19972,7 @@
         },
         {
           "date": "2026-12-06",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-12-13",
@@ -19968,13 +19980,13 @@
         },
         {
           "date": "2026-12-20",
-          "value": 10
+          "value": 9
         }
       ],
       "summary": {
-        "latest": 10,
+        "latest": 9,
         "avg": 8.8,
-        "change_pct": 21.2
+        "change_pct": 15.2
       },
       "rising_queries": [
         {
@@ -19987,7 +19999,7 @@
         },
         {
           "query": "satoshi nakamoto vans",
-          "value": 800
+          "value": 850
         },
         {
           "query": "nettspend vans",
@@ -19995,7 +20007,7 @@
         },
         {
           "query": "pearl vans",
-          "value": 550
+          "value": 650
         }
       ]
     },
@@ -20069,7 +20081,7 @@
         },
         {
           "date": "2026-04-12",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-04-19",
@@ -20224,7 +20236,7 @@
       "rising_queries": [
         {
           "query": "dr. martens pvj",
-          "value": 117500
+          "value": 115000
         },
         {
           "query": "dr. martens sandals",
@@ -20232,15 +20244,15 @@
         },
         {
           "query": "dr. martens shoes",
+          "value": 70
+        },
+        {
+          "query": "dr. martens boots",
           "value": 60
         },
         {
           "query": "dr. martens 101",
           "value": 60
-        },
-        {
-          "query": "dr. martens boots",
-          "value": 50
         }
       ]
     },
@@ -20266,11 +20278,11 @@
         },
         {
           "date": "2026-01-18",
-          "value": 7
+          "value": 6
         },
         {
           "date": "2026-01-25",
-          "value": 6
+          "value": 7
         },
         {
           "date": "2026-02-01",
@@ -20286,7 +20298,7 @@
         },
         {
           "date": "2026-02-22",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-03-01",
@@ -20294,11 +20306,11 @@
         },
         {
           "date": "2026-03-08",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-03-15",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-03-22",
@@ -20318,7 +20330,7 @@
         },
         {
           "date": "2026-04-19",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-04-26",
@@ -20378,7 +20390,7 @@
         },
         {
           "date": "2026-08-02",
-          "value": 10
+          "value": 11
         },
         {
           "date": "2026-08-09",
@@ -20390,7 +20402,7 @@
         },
         {
           "date": "2026-08-23",
-          "value": 10
+          "value": 9
         },
         {
           "date": "2026-08-30",
@@ -20446,7 +20458,7 @@
         },
         {
           "date": "2026-11-29",
-          "value": 9
+          "value": 10
         },
         {
           "date": "2026-12-06",
@@ -20464,12 +20476,12 @@
       "summary": {
         "latest": 9,
         "avg": 9.1,
-        "change_pct": 8.8
+        "change_pct": 11.8
       },
       "rising_queries": [
         {
           "query": "yugioh crocs",
-          "value": 2000
+          "value": 2700
         },
         {
           "query": "crocs miami flip flops",
@@ -20527,7 +20539,7 @@
         },
         {
           "date": "2026-02-15",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-02-22",
@@ -20543,7 +20555,7 @@
         },
         {
           "date": "2026-03-15",
-          "value": 5
+          "value": 4
         },
         {
           "date": "2026-03-22",
@@ -20587,7 +20599,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-06-07",
@@ -20619,11 +20631,11 @@
         },
         {
           "date": "2026-07-26",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-08-02",
-          "value": 7
+          "value": 8
         },
         {
           "date": "2026-08-09",
@@ -20643,7 +20655,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 6
+          "value": 5
         },
         {
           "date": "2026-09-13",
@@ -20675,7 +20687,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-11-08",
@@ -20709,12 +20721,16 @@
       "summary": {
         "latest": 5,
         "avg": 5.7,
-        "change_pct": 17.6
+        "change_pct": 11.1
       },
       "rising_queries": [
         {
           "query": "birkenstock repetto",
-          "value": 8450
+          "value": 9350
+        },
+        {
+          "query": "birkenstock amsterdam wrapped",
+          "value": 7050
         },
         {
           "query": "birkenstock amsterdam",
@@ -20727,10 +20743,6 @@
         {
           "query": "birkenstock boston soft footbed suede",
           "value": 250
-        },
-        {
-          "query": "birkenstock arizona sandals",
-          "value": 250
         }
       ]
     },
@@ -20740,7 +20752,7 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 16
+          "value": 15
         },
         {
           "date": "2025-12-28",
@@ -20756,7 +20768,7 @@
         },
         {
           "date": "2026-01-18",
-          "value": 7
+          "value": 6
         },
         {
           "date": "2026-01-25",
@@ -20836,7 +20848,7 @@
         },
         {
           "date": "2026-06-07",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-06-14",
@@ -20924,7 +20936,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 13
+          "value": 12
         },
         {
           "date": "2026-11-15",
@@ -20932,11 +20944,11 @@
         },
         {
           "date": "2026-11-22",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-11-29",
-          "value": 15
+          "value": 16
         },
         {
           "date": "2026-12-06",
@@ -20954,24 +20966,24 @@
       "summary": {
         "latest": 14,
         "avg": 6.2,
-        "change_pct": 5.4
+        "change_pct": 11.1
       },
       "rising_queries": [
         {
           "query": "ugg evelina",
-          "value": 49000
+          "value": 54550
         },
         {
           "query": "ugg evelina clog",
-          "value": 33700
+          "value": 35350
         },
         {
           "query": "ugg goldenstar evelina",
-          "value": 29650
+          "value": 30450
         },
         {
           "query": "ugg goldenstar evelina clog",
-          "value": 16550
+          "value": 16500
         },
         {
           "query": "ugg women's tasman ii",
@@ -21069,7 +21081,7 @@
         },
         {
           "date": "2026-05-17",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-05-24",
@@ -21077,7 +21089,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-06-07",
@@ -21157,7 +21169,7 @@
         },
         {
           "date": "2026-10-18",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-10-25",
@@ -21193,34 +21205,34 @@
         },
         {
           "date": "2026-12-20",
-          "value": 4
+          "value": 5
         }
       ],
       "summary": {
-        "latest": 4,
+        "latest": 5,
         "avg": 3.1,
-        "change_pct": 5.6
+        "change_pct": 11.1
       },
       "rising_queries": [
-        {
-          "query": "bonprix",
-          "value": 11550
-        },
-        {
-          "query": "bon prix",
-          "value": 5900
-        },
         {
           "query": "men's timberland premium 6-inch waterproof boots",
           "value": 650
         },
         {
           "query": "timberland promotion",
-          "value": 400
+          "value": 350
         },
         {
           "query": "timberland official",
           "value": 350
+        },
+        {
+          "query": "timberland sunglasses",
+          "value": 350
+        },
+        {
+          "query": "timberland white ledge waterproof boot",
+          "value": 300
         }
       ]
     },
@@ -21318,7 +21330,7 @@
         },
         {
           "date": "2026-05-24",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-05-31",
@@ -21378,7 +21390,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-09-13",
@@ -21443,17 +21455,21 @@
       ],
       "summary": {
         "latest": 2,
-        "avg": 2.2,
+        "avg": 2.3,
         "change_pct": 0.0
       },
       "rising_queries": [
         {
+          "query": "everest shoes",
+          "value": 7250
+        },
+        {
           "query": "dick clarks new years eve 2026",
-          "value": 2550
+          "value": 2800
         },
         {
           "query": "clarks women's mira bay",
-          "value": 1150
+          "value": 1000
         },
         {
           "query": "clarks apple",
@@ -21462,10 +21478,6 @@
         {
           "query": "clarks steakhouse",
           "value": 300
-        },
-        {
-          "query": "clarks usa",
-          "value": 80
         }
       ]
     },
@@ -21551,11 +21563,11 @@
         },
         {
           "date": "2026-05-03",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-05-10",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-05-17",
@@ -21688,29 +21700,29 @@
       ],
       "summary": {
         "latest": 0,
-        "avg": 0.2,
+        "avg": 0.1,
         "change_pct": 0
       },
       "rising_queries": [
         {
           "query": "allbirds ai pivot",
-          "value": 69550
-        },
-        {
-          "query": "newbird ai",
-          "value": 43350
-        },
-        {
-          "query": "american exchange group",
-          "value": 31050
-        },
-        {
-          "query": "smartbird",
-          "value": 26000
+          "value": 68550
         },
         {
           "query": "allbirds class action lawsuit",
-          "value": 3050
+          "value": 2850
+        },
+        {
+          "query": "allbirds shoes ai stock",
+          "value": 2250
+        },
+        {
+          "query": "ai allbirds shoes",
+          "value": 500
+        },
+        {
+          "query": "allbirds ai",
+          "value": 300
         }
       ]
     },
@@ -21744,7 +21756,7 @@
         },
         {
           "date": "2026-02-01",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-02-08",
@@ -21776,7 +21788,7 @@
         },
         {
           "date": "2026-03-29",
-          "value": 8
+          "value": 9
         },
         {
           "date": "2026-04-05",
@@ -21796,11 +21808,11 @@
         },
         {
           "date": "2026-05-03",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-05-10",
-          "value": 9
+          "value": 8
         },
         {
           "date": "2026-05-17",
@@ -21812,7 +21824,7 @@
         },
         {
           "date": "2026-05-31",
-          "value": 8
+          "value": 7
         },
         {
           "date": "2026-06-07",
@@ -21884,7 +21896,7 @@
         },
         {
           "date": "2026-10-04",
-          "value": 5
+          "value": 6
         },
         {
           "date": "2026-10-11",
@@ -21939,23 +21951,23 @@
       "rising_queries": [
         {
           "query": "skechers garage shoes",
-          "value": 2500
+          "value": 2350
         },
         {
           "query": "skechers women's go walk arch fit 2.0",
-          "value": 1950
+          "value": 1900
         },
         {
           "query": "skechers garage",
           "value": 1500
         },
         {
-          "query": "skechers go walk arch fit",
+          "query": "skechers women's uno stand on air",
           "value": 250
         },
         {
-          "query": "skechers women's uno stand on air",
-          "value": 250
+          "query": "skechers go walk arch fit",
+          "value": 200
         }
       ]
     },
@@ -21965,19 +21977,19 @@
       "series": [
         {
           "date": "2025-12-21",
-          "value": 43
+          "value": 41
         },
         {
           "date": "2025-12-28",
-          "value": 40
+          "value": 37
         },
         {
           "date": "2026-01-04",
-          "value": 40
+          "value": 39
         },
         {
           "date": "2026-01-11",
-          "value": 41
+          "value": 39
         },
         {
           "date": "2026-01-18",
@@ -21985,47 +21997,47 @@
         },
         {
           "date": "2026-01-25",
-          "value": 39
-        },
-        {
-          "date": "2026-02-01",
           "value": 38
         },
         {
-          "date": "2026-02-08",
-          "value": 37
+          "date": "2026-02-01",
+          "value": 35
         },
         {
-          "date": "2026-02-15",
+          "date": "2026-02-08",
           "value": 36
         },
         {
+          "date": "2026-02-15",
+          "value": 35
+        },
+        {
           "date": "2026-02-22",
-          "value": 35
-        },
-        {
-          "date": "2026-03-01",
-          "value": 35
-        },
-        {
-          "date": "2026-03-08",
-          "value": 31
-        },
-        {
-          "date": "2026-03-15",
           "value": 34
         },
         {
+          "date": "2026-03-01",
+          "value": 31
+        },
+        {
+          "date": "2026-03-08",
+          "value": 30
+        },
+        {
+          "date": "2026-03-15",
+          "value": 33
+        },
+        {
           "date": "2026-03-22",
-          "value": 46
+          "value": 45
         },
         {
           "date": "2026-03-29",
-          "value": 53
+          "value": 54
         },
         {
           "date": "2026-04-05",
-          "value": 54
+          "value": 52
         },
         {
           "date": "2026-04-12",
@@ -22037,27 +22049,27 @@
         },
         {
           "date": "2026-04-26",
-          "value": 54
+          "value": 53
         },
         {
           "date": "2026-05-03",
-          "value": 64
+          "value": 63
         },
         {
           "date": "2026-05-10",
-          "value": 61
+          "value": 58
         },
         {
           "date": "2026-05-17",
-          "value": 42
+          "value": 41
         },
         {
           "date": "2026-05-24",
-          "value": 45
+          "value": 46
         },
         {
           "date": "2026-05-31",
-          "value": 45
+          "value": 44
         },
         {
           "date": "2026-06-07",
@@ -22065,23 +22077,23 @@
         },
         {
           "date": "2026-06-14",
-          "value": 42
+          "value": 43
         },
         {
           "date": "2026-06-21",
-          "value": 41
+          "value": 38
         },
         {
           "date": "2026-06-28",
-          "value": 39
+          "value": 37
         },
         {
           "date": "2026-07-05",
-          "value": 36
+          "value": 34
         },
         {
           "date": "2026-07-12",
-          "value": 33
+          "value": 34
         },
         {
           "date": "2026-07-19",
@@ -22101,15 +22113,15 @@
         },
         {
           "date": "2026-08-16",
-          "value": 33
+          "value": 32
         },
         {
           "date": "2026-08-23",
-          "value": 31
+          "value": 30
         },
         {
           "date": "2026-08-30",
-          "value": 36
+          "value": 34
         },
         {
           "date": "2026-09-06",
@@ -22125,7 +22137,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 35
+          "value": 33
         },
         {
           "date": "2026-10-04",
@@ -22137,15 +22149,15 @@
         },
         {
           "date": "2026-10-18",
-          "value": 28
-        },
-        {
-          "date": "2026-10-25",
           "value": 27
         },
         {
-          "date": "2026-11-01",
+          "date": "2026-10-25",
           "value": 26
+        },
+        {
+          "date": "2026-11-01",
+          "value": 28
         },
         {
           "date": "2026-11-08",
@@ -22157,7 +22169,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 41
+          "value": 40
         },
         {
           "date": "2026-11-29",
@@ -22165,30 +22177,30 @@
         },
         {
           "date": "2026-12-06",
-          "value": 37
+          "value": 35
         },
         {
           "date": "2026-12-13",
-          "value": 38
+          "value": 36
         },
         {
           "date": "2026-12-20",
-          "value": 40
+          "value": 37
         }
       ],
       "summary": {
-        "latest": 40,
-        "avg": 39.0,
-        "change_pct": 19.7
+        "latest": 37,
+        "avg": 38.1,
+        "change_pct": 13.3
       },
       "rising_queries": [
         {
           "query": "coach chelsea 30",
-          "value": 4600
+          "value": 5250
         },
         {
           "query": "coach sullivan portfolio brief",
-          "value": 3950
+          "value": 4100
         },
         {
           "query": "ck444 coach wallet",
@@ -22200,7 +22212,7 @@
         },
         {
           "query": "coach earrings",
-          "value": 600
+          "value": 550
         }
       ]
     },
@@ -22270,11 +22282,11 @@
         },
         {
           "date": "2026-04-05",
-          "value": 20
+          "value": 19
         },
         {
           "date": "2026-04-12",
-          "value": 20
+          "value": 21
         },
         {
           "date": "2026-04-19",
@@ -22314,7 +22326,7 @@
         },
         {
           "date": "2026-06-21",
-          "value": 4
+          "value": 5
         },
         {
           "date": "2026-06-28",
@@ -22428,12 +22440,8 @@
       },
       "rising_queries": [
         {
-          "query": "michael kors jet set medium double pocket tote bag",
-          "value": 7450
-        },
-        {
           "query": "michael kors marilyn medium signature logo convertible satchel",
-          "value": 5650
+          "value": 8650
         },
         {
           "query": "michael kors eau de parfum",
@@ -22441,11 +22449,15 @@
         },
         {
           "query": "michael kors backpack",
-          "value": 900
+          "value": 600
         },
         {
           "query": "michael kors sandals",
           "value": 550
+        },
+        {
+          "query": "michael kors sneakers",
+          "value": 500
         }
       ]
     },
@@ -22503,7 +22515,7 @@
         },
         {
           "date": "2026-03-15",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-03-22",
@@ -22535,7 +22547,7 @@
         },
         {
           "date": "2026-05-10",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-05-17",
@@ -22595,7 +22607,7 @@
         },
         {
           "date": "2026-08-23",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-08-30",
@@ -22603,7 +22615,7 @@
         },
         {
           "date": "2026-09-06",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-09-13",
@@ -22639,7 +22651,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-11-15",
@@ -22669,27 +22681,27 @@
       "summary": {
         "latest": 2,
         "avg": 1.7,
-        "change_pct": 14.3
+        "change_pct": 0.0
       },
       "rising_queries": [
         {
           "query": "kate spade cargo shoulder bag",
-          "value": 4850
+          "value": 3350
         },
         {
           "query": "kate spade scallop apple watch band",
-          "value": 2100
+          "value": 2500
         },
         {
           "query": "kate spade dachshund bag",
-          "value": 800
+          "value": 750
         },
         {
           "query": "kate spade 454 small shoulder bag",
           "value": 600
         },
         {
-          "query": "kate spade 454",
+          "query": "kate spade sneakers",
           "value": 300
         }
       ]
@@ -22844,7 +22856,7 @@
         },
         {
           "date": "2026-08-30",
-          "value": 4
+          "value": 3
         },
         {
           "date": "2026-09-06",
@@ -22919,11 +22931,11 @@
       "rising_queries": [
         {
           "query": "tory burch charlie drawstring bag",
-          "value": 40000
+          "value": 41750
         },
         {
           "query": "tory burch charlie",
-          "value": 2900
+          "value": 2950
         },
         {
           "query": "tory burch coupon code",
@@ -22931,7 +22943,7 @@
         },
         {
           "query": "tory burch official",
-          "value": 1000
+          "value": 950
         },
         {
           "query": "tory burch promo code",
@@ -23081,7 +23093,7 @@
         },
         {
           "date": "2026-08-16",
-          "value": 3
+          "value": 4
         },
         {
           "date": "2026-08-23",
@@ -23101,7 +23113,7 @@
         },
         {
           "date": "2026-09-20",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-09-27",
@@ -23133,7 +23145,7 @@
         },
         {
           "date": "2026-11-15",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-11-22",
@@ -23158,13 +23170,13 @@
       ],
       "summary": {
         "latest": 3,
-        "avg": 2.5,
-        "change_pct": 20.0
+        "avg": 2.6,
+        "change_pct": 33.3
       },
       "rising_queries": [
         {
           "query": "longchamp le cadence",
-          "value": 9000
+          "value": 11400
         },
         {
           "query": "longchamp le pliage energy xs",
@@ -23176,7 +23188,7 @@
         },
         {
           "query": "longchamp large le pliage tote",
-          "value": 350
+          "value": 300
         },
         {
           "query": "longchamp le pliage energy",
@@ -23409,15 +23421,15 @@
       "rising_queries": [
         {
           "query": "skims advent calendar 2026",
-          "value": 45650
+          "value": 45050
         },
         {
           "query": "nike skims yoga mat",
-          "value": 2050
+          "value": 1700
         },
         {
           "query": "skims discount code 2026",
-          "value": 1150
+          "value": 1200
         },
         {
           "query": "skims advent calendar",
@@ -23425,7 +23437,7 @@
         },
         {
           "query": "nike skims shoes",
-          "value": 650
+          "value": 700
         }
       ]
     },
@@ -23447,7 +23459,7 @@
         },
         {
           "date": "2026-01-11",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-01-18",
@@ -23487,7 +23499,7 @@
         },
         {
           "date": "2026-03-22",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-03-29",
@@ -23583,11 +23595,11 @@
         },
         {
           "date": "2026-09-06",
-          "value": 2
+          "value": 3
         },
         {
           "date": "2026-09-13",
-          "value": 3
+          "value": 2
         },
         {
           "date": "2026-09-20",
@@ -23654,11 +23666,11 @@
       "rising_queries": [
         {
           "query": "aritzia clientele sale 2026",
-          "value": 3650
+          "value": 4200
         },
         {
           "query": "aritzia warehouse sale 2026",
-          "value": 3100
+          "value": 2900
         },
         {
           "query": "aritzia mockneck",
@@ -23666,7 +23678,7 @@
         },
         {
           "query": "aritzia lodge pants",
-          "value": 160
+          "value": 170
         },
         {
           "query": "aritzia set",
@@ -23840,7 +23852,7 @@
         },
         {
           "date": "2026-09-27",
-          "value": 2
+          "value": 1
         },
         {
           "date": "2026-10-04",
@@ -23856,7 +23868,7 @@
         },
         {
           "date": "2026-10-25",
-          "value": 1
+          "value": 2
         },
         {
           "date": "2026-11-01",
@@ -23899,19 +23911,19 @@
       "rising_queries": [
         {
           "query": "noble lady reformation guide",
-          "value": 211400
+          "value": 210350
         },
         {
           "query": "noble lady reformation guide novel",
-          "value": 15150
+          "value": 15050
         },
         {
           "query": "reformation jillian silk dress",
-          "value": 650
+          "value": 600
         },
         {
           "query": "reformation clara cashmere crew cardigan",
-          "value": 600
+          "value": 550
         },
         {
           "query": "nail reformation press ons",
@@ -24143,24 +24155,24 @@
       },
       "rising_queries": [
         {
-          "query": "everlane sold to shein",
-          "value": 24400
-        },
-        {
-          "query": "everlane bought by shein",
-          "value": 9850
-        },
-        {
-          "query": "everlane mac coat",
-          "value": 950
+          "query": "loni everlane",
+          "value": 2200
         },
         {
           "query": "everlane shein",
-          "value": 900
+          "value": 850
+        },
+        {
+          "query": "everlane alpaca sweater",
+          "value": 550
         },
         {
           "query": "everlane cashmere sweater",
-          "value": 200
+          "value": 250
+        },
+        {
+          "query": "everlane boxy sweater",
+          "value": 250
         }
       ]
     },
@@ -24294,7 +24306,7 @@
         },
         {
           "date": "2026-07-26",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-08-02",
@@ -24383,29 +24395,29 @@
       ],
       "summary": {
         "latest": 1,
-        "avg": 1.0,
+        "avg": 1.1,
         "change_pct": 0.0
       },
       "rising_queries": [
         {
           "query": "madewell tj maxx sweater recall",
-          "value": 24350
+          "value": 24300
         },
         {
           "query": "madewell sunglasses",
-          "value": 550
+          "value": 500
+        },
+        {
+          "query": "madewell sneakers",
+          "value": 250
         },
         {
           "query": "madewell sandals",
           "value": 250
         },
         {
-          "query": "madewell sneakers",
-          "value": 200
-        },
-        {
           "query": "madewell men",
-          "value": 160
+          "value": 170
         }
       ]
     }
